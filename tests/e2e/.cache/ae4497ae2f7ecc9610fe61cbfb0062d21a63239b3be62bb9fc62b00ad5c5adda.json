@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-12T15:08:27.067Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Create Post\"",
+        "target": {
+          "role": "link",
+          "name": "Create Post"
+        }
+      },
+      {
+        "name": "type",
+        "summary": "type \"First Stitch Sampler\" into textbox \"Title\"",
+        "target": {
+          "role": "textbox",
+          "name": "Title",
+          "placeholder": "Give your post a clear title"
+        },
+        "value": "First Stitch Sampler"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Publish\"",
+        "target": {
+          "role": "button",
+          "name": "Publish"
+        }
+      },
+      {
+        "name": "type",
+        "summary": "type \"A first stitch sampler post.\" into textbox \"Body\"",
+        "target": {
+          "role": "textbox",
+          "name": "Body",
+          "placeholder": "Tell the community about your project, pattern, or idea…"
+        },
+        "value": "A first stitch sampler post."
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Publish\"",
+        "target": {
+          "role": "button",
+          "name": "Publish"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap combobox \"Category\"",
+        "target": {
+          "role": "combobox",
+          "name": "Category"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap option \"Afghans\"",
+        "target": {
+          "role": "option",
+          "name": "Afghans"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Publish\"",
+        "target": {
+          "role": "button",
+          "name": "Publish"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "feed-and-profile-shortened-name.e2e.ts::feed-and-profile-shortened-name",
+      "targetId": "web",
+      "instructionDigest": "3e8f6fe312af9b5976fb402b57c3f186331cb7a79567fb289a5d15427d4bbe83",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Created a post titled \"First Stitch Sampler\" (body \"A first stitch sampler post.\", category Afghans, status Publish) and pressed Publish. The app navigated to the post page /post/0 showing heading \"First Stitch Sampler\" by u/stitcher_u75r2-…, just now.",
+    "startPath": "/?q=",
+    "endPath": "/post/0",
+    "endAnchors": [
+      {
+        "role": "button",
+        "name": "Upvote"
+      },
+      {
+        "role": "button",
+        "name": "Downvote"
+      },
+      {
+        "role": "link",
+        "name": "Afghans"
+      },
+      {
+        "role": "heading",
+        "name": "First Stitch Sampler"
+      },
+      {
+        "text": "just now"
+      },
+      {
+        "text": "0 comments"
+      },
+      {
+        "role": "button",
+        "name": "Pin"
+      },
+      {
+        "role": "button",
+        "name": "Edit"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "tab",
+        "name": "Hot"
+      },
+      {
+        "role": "tab",
+        "name": "New",
+        "states": [
+          "selected"
+        ]
+      },
+      {
+        "role": "tab",
+        "name": "Top"
+      },
+      {
+        "text": "No posts yet"
+      },
+      {
+        "text": "Be the first to share a stitch with the community."
+      },
+      {
+        "role": "tablist",
+        "name": "Sort feed"
+      }
+    ],
+    "endWaitMs": 11859,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

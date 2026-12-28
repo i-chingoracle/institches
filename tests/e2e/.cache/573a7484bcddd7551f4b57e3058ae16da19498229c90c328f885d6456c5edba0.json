@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-10T17:41:44.276Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Create Post\"",
+        "target": {
+          "role": "link",
+          "name": "Create Post"
+        }
+      },
+      {
+        "name": "type",
+        "summary": "type \"Tagged Afghan\" into textbox \"Title\"",
+        "target": {
+          "role": "textbox",
+          "name": "Title",
+          "placeholder": "Give your post a clear title"
+        },
+        "value": "Tagged Afghan"
+      },
+      {
+        "name": "tap",
+        "summary": "tap combobox \"Category\"",
+        "target": {
+          "role": "combobox",
+          "name": "Category"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap option \"Afghans\"",
+        "target": {
+          "role": "option",
+          "name": "Afghans"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Publish\"",
+        "target": {
+          "role": "button",
+          "name": "Publish"
+        }
+      },
+      {
+        "name": "type",
+        "summary": "type \"A tagged afghan post.\" into textbox \"Body\"",
+        "target": {
+          "role": "textbox",
+          "name": "Body",
+          "placeholder": "Tell the community about your project, pattern, or idea…"
+        },
+        "value": "A tagged afghan post."
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Publish\"",
+        "target": {
+          "role": "button",
+          "name": "Publish"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "edit-post-tags-follow-category.e2e.ts::edit-post-tags-follow-category",
+      "targetId": "web",
+      "instructionDigest": "e56d9f43e19651d7711c3006f022177f7c9f60dcaf1857d7b5dcb590497ff83b",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Created a post titled \"Tagged Afghan\" in the Afghans category (with body text) and pressed Publish. The app navigated to /post/0 showing the published post \"Tagged Afghan\" under the Afghans category.",
+    "startPath": "/?q=",
+    "endPath": "/post/0",
+    "endAnchors": [
+      {
+        "role": "button",
+        "name": "Upvote"
+      },
+      {
+        "role": "button",
+        "name": "Downvote"
+      },
+      {
+        "role": "link",
+        "name": "Afghans"
+      },
+      {
+        "role": "heading",
+        "name": "Tagged Afghan"
+      },
+      {
+        "text": "just now"
+      },
+      {
+        "text": "0 comments"
+      },
+      {
+        "role": "button",
+        "name": "Pin"
+      },
+      {
+        "role": "button",
+        "name": "Edit"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "tab",
+        "name": "Hot"
+      },
+      {
+        "role": "tab",
+        "name": "New",
+        "states": [
+          "selected"
+        ]
+      },
+      {
+        "role": "tab",
+        "name": "Top"
+      },
+      {
+        "text": "No posts yet"
+      },
+      {
+        "text": "Be the first to share a stitch with the community."
+      },
+      {
+        "role": "tablist",
+        "name": "Sort feed"
+      }
+    ],
+    "endWaitMs": 11668,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

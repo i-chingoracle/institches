@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "comment-image-2mb-limit",
+    "kind": "interactive",
+    "goal": "Comment image uploads still reject files over 2 MB with the 2 MB message",
+    "requirementIndexes": [
+      0
+    ],
+    "acceptanceCriteriaIndexes": [
+      2
+    ],
+    "steps": [
+      "Sign in",
+      "Open the post titled Big Photo Post",
+      "Upload fixtures/comment-photo.png to the comment image file input"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Create Post"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Comments"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "That image is too large. Please choose one under 2 MB."
+      }
+    ],
+    "fixtures": [
+      {
+        "kind": "png",
+        "name": "comment-photo.png",
+        "sizeKb": 2500
+      }
+    ]
+  }
+}

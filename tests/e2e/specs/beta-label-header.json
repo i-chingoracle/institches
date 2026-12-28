@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "beta-label-header",
+    "kind": "static",
+    "goal": "The header shows In Stitches with beta in smaller type beneath it, and the nav links still work",
+    "requirementIndexes": [
+      1
+    ],
+    "acceptanceCriteriaIndexes": [
+      3,
+      4
+    ],
+    "steps": [
+      "Open the home page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "In Stitches"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "beta"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Rib Ticklers"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "About"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Create Post"
+      }
+    ]
+  }
+}

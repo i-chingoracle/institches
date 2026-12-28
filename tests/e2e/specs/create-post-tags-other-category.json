@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "create-post-tags-other-category",
+    "kind": "interactive",
+    "goal": "Switching category on Create Post shows only the newly chosen category's tags",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Press Create Post",
+      "Choose the category Clothing",
+      "Select the tag Knitting",
+      "Add a post titled Linen Summer Top and press Publish"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "In Stitches"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Create a post"
+      },
+      {
+        "afterStep": 1,
+        "expectNoText": "Crochet"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Knitting"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Knitting"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Linen Summer Top"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Knitting"
+      }
+    ]
+  }
+}

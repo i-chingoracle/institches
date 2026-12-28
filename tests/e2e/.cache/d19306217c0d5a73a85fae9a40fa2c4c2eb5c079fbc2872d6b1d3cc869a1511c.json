@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-15T20:28:09.557Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Create Post\"",
+        "target": {
+          "role": "link",
+          "name": "Create Post"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "post-image-over-3mb-rejected.e2e.ts::post-image-over-3mb-rejected",
+      "targetId": "web",
+      "instructionDigest": "6415cf629cf33662f6422f6a64f54f63beebef7796ae492a44d22019f6f586b2",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed the Create Post link; the app navigated to /create-post showing the \"Create a post\" form with Title, Body, Link, Category, Images (0/4) with Add image, Cancel and Publish controls.",
+    "startPath": "/?q=",
+    "endPath": "/create-post",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Create a post"
+      },
+      {
+        "text": "Share a project, pattern, or link with the In Stitches community."
+      },
+      {
+        "text": "Status"
+      },
+      {
+        "role": "radio",
+        "name": "Publish",
+        "states": [
+          "checked"
+        ]
+      },
+      {
+        "role": "radio",
+        "name": "Draft"
+      },
+      {
+        "text": "Published posts are visible to everyone in the community."
+      },
+      {
+        "text": "Title"
+      },
+      {
+        "role": "textbox",
+        "name": "Title",
+        "placeholder": "Give your post a clear title"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "tab",
+        "name": "Hot"
+      },
+      {
+        "role": "tab",
+        "name": "New",
+        "states": [
+          "selected"
+        ]
+      },
+      {
+        "role": "tab",
+        "name": "Top"
+      },
+      {
+        "text": "No posts yet"
+      },
+      {
+        "text": "Be the first to share a stitch with the community."
+      },
+      {
+        "role": "tablist",
+        "name": "Sort feed"
+      }
+    ],
+    "endWaitMs": 10651,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

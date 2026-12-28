@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-15T20:33:40.419Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap node \"Add image\"",
+        "target": {
+          "text": "Add image"
+        }
+      },
+      {
+        "name": "tapAt",
+        "summary": "tap the point (633, 458) on node \"Add image\"",
+        "point": {
+          "x": 633,
+          "y": 458
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "within": {
+          "target": {
+            "text": "Add image"
+          },
+          "fx": 0.5008,
+          "fy": 0.4167
+        }
+      },
+      {
+        "name": "upload",
+        "summary": "upload \"fixtures/huge-photo.png\" to button \"Add image\"",
+        "target": {
+          "role": "button",
+          "name": "Add image"
+        },
+        "paths": [
+          "fixtures/huge-photo.png"
+        ]
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "post-image-over-3mb-rejected.e2e.ts::post-image-over-3mb-rejected",
+      "targetId": "web",
+      "instructionDigest": "b7e1ac8f0593c6e012fbb3e569aa9f5c82e662a90d10cb4085dca460bffeb388",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Uploaded fixtures/huge-photo.png to the Post images file input (the \"Add image\" label). The app rejected it with \"That image is too large. Please choose one under 3 MB.\" and Images stayed at (0/4).",
+    "startPath": "/create-post",
+    "endPath": "/create-post",
+    "endAnchors": [
+      {
+        "text": "That image is too large. Please choose one under 3 MB."
+      }
+    ],
+    "endWaitMs": 11262,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

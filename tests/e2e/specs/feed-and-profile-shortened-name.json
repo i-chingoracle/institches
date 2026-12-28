@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "feed-and-profile-shortened-name",
+    "kind": "interactive",
+    "goal": "A signed-in stitcher's long system-generated name appears shortened with an ellipsis on the feed and on their profile page",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Create a post titled First Stitch Sampler and press Publish",
+      "Open your profile"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "In Stitches"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "First Stitch Sampler"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "stitcher_"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "First Stitch Sampler"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "stitcher_"
+      }
+    ]
+  }
+}

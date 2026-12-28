@@ -1,0 +1,2744 @@
+// Version: 4.0.0
+type AboutBlock__156879040 =
+  {
+    #image : ImageBlock__1063202830;
+    #text : [TextElement__12100789];
+    #video : VideoBlock__807083283
+  };
+type AboutBlock__975634478 =
+  {
+    #image : ImageBlock__1001529522;
+    #text : [TextElement__507377834];
+    #video : VideoBlock__210080462
+  };
+type AboutNode__1004884906 =
+  {
+    #bullets : [[InlineSpan__711037199]];
+    #heading : HeadingNode__112183758;
+    #image : ImageNode__981127725;
+    #paragraph : [InlineSpan__711037199];
+    #video : VideoNode__504037481
+  };
+type AboutNode__1062877430 =
+  {
+    #bullets : [[InlineSpan__59595275]];
+    #heading : HeadingNode__90606370;
+    #image : ImageNode__1064510009;
+    #paragraph : [InlineSpan__59595275];
+    #video : VideoNode__1002522483
+  };
+type AboutNode__201477604 =
+  {
+    #bullets : [[InlineSpan__1001789129]];
+    #heading : HeadingNode__1035817480;
+    #image : ImageNode__272099783;
+    #paragraph : [InlineSpan__1001789129];
+    #video : VideoNode__1022072835
+  };
+type AboutNode__247266192 =
+  {
+    #bullets : [[InlineSpan__323319471]];
+    #heading : HeadingNode__161260338;
+    #image : ImageNode__571843358;
+    #paragraph : [InlineSpan__323319471];
+    #video : VideoNode__838234201
+  };
+type AboutNode__484821276 =
+  {
+    #bullets : [[InlineSpan__174525263]];
+    #heading : HeadingNode__418602821;
+    #image : ImageNode__640733550;
+    #paragraph : [InlineSpan__174525263];
+    #video : VideoNode__1033355482
+  };
+type AboutNode__509714127 =
+  {
+    #bullets : [[InlineSpan__967786264]];
+    #heading : HeadingNode__130094720;
+    #image : ImageNode__216105228;
+    #paragraph : [InlineSpan__967786264];
+    #video : VideoNode__32748466
+  };
+type AboutNode__545639376 =
+  {
+    #bullets : [[InlineSpan__620460893]];
+    #heading : HeadingNode__884840633;
+    #image : ImageNode__415342312;
+    #paragraph : [InlineSpan__620460893];
+    #video : VideoNode__616789686
+  };
+type AboutNode__621648146 =
+  {
+    #bullets : [[InlineSpan__868802116]];
+    #heading : HeadingNode__142178135;
+    #image : ImageNode__64364719;
+    #paragraph : [InlineSpan__868802116];
+    #video : VideoNode__646134488
+  };
+type AccessControlState__1007070994 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__920146825>
+  };
+type AccessControlState__237232917 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__778770049>
+  };
+type AccessControlState__239833182 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__878589887>
+  };
+type AccessControlState__241766702 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__182222901>
+  };
+type AccessControlState__276991130 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__453411650>
+  };
+type AccessControlState__287620108 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__278199357>
+  };
+type AccessControlState__306261120 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__642900284>
+  };
+type AccessControlState__332939798 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__146017197>
+  };
+type AccessControlState__360864626 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__842159967>
+  };
+type AccessControlState__424933031 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__563258213>
+  };
+type AccessControlState__482176106 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__241095874>
+  };
+type AccessControlState__484837745 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__283607453>
+  };
+type AccessControlState__492429772 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__869643639>
+  };
+type AccessControlState__543114809 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__161878214>
+  };
+type AccessControlState__5699184 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__637619248>
+  };
+type AccessControlState__632294918 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__588172888>
+  };
+type AccessControlState__705875682 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__396863615>
+  };
+type AccessControlState__726381554 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__898470527>
+  };
+type AccessControlState__770554610 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__1043705541>
+  };
+type AccessControlState__835418461 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__897112001>
+  };
+type AccessControlState__855141782 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__454529321>
+  };
+type AccessControlState__977657133 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__722930509>
+  };
+type AccessControlState__989500649 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__587273382>
+  };
+type AccessControlState__999074781 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__727020123>
+  };
+type CategoryKey__997500556 = (Text, Text);
+type Category__1002989375 = {createdAt : Int; name : Text};
+type Category__107555397 = {createdAt : Int; name : Text; parent : ?Text};
+type Category__120114168 = {createdAt : Int; name : Text; parent : ?Text};
+type Category__12487314 = {createdAt : Int; name : Text; parent : ?Text};
+type Category__135007332 = {createdAt : Int; name : Text};
+type Category__199628769 = {createdAt : Int; name : Text; parent : ?Text};
+type Category__259771218 = {createdAt : Int; name : Text};
+type Category__299778551 = {createdAt : Int; name : Text; parent : ?Text};
+type Category__318963896 = {createdAt : Int; name : Text; parent : ?Text};
+type Category__349932887 = {createdAt : Int; name : Text; parent : ?Text};
+type Category__392760779 = {createdAt : Int; name : Text; parent : ?Text};
+type Category__401614994 = {createdAt : Int; name : Text};
+type Category__450921725 = {createdAt : Int; name : Text};
+type Category__527419468 = {createdAt : Int; name : Text; parent : ?Text};
+type Category__54696912 = {createdAt : Int; name : Text; parent : ?Text};
+type Category__571786968 = {createdAt : Int; name : Text};
+type Category__592596694 = {createdAt : Int; name : Text};
+type Category__693554875 = {createdAt : Int; name : Text; parent : ?Text};
+type Category__712176258 = {createdAt : Int; name : Text};
+type Category__725695099 = {createdAt : Int; name : Text};
+type Category__733724725 = {createdAt : Int; name : Text};
+type Category__754004222 = {createdAt : Int; name : Text; parent : ?Text};
+type Category__818571136 = {createdAt : Int; name : Text; parent : ?Text};
+type Category__882721057 = {createdAt : Int; name : Text; parent : ?Text};
+type Category__887293027 = {createdAt : Int; name : Text};
+type Category__951578199 = {createdAt : Int; name : Text; parent : ?Text};
+type Comment__1048924952 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    image : ?Blob;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__166355762 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__166380601 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__189340101 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    image : ?Blob;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__256625844 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__26061916 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__274813198 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__286728597 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__305657108 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__3190591 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    image : ?Blob;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__324322449 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__440199994 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__455430074 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    image : ?ExternalBlob__220559234;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__485761485 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__503384378 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__604835692 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__612394689 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    image : ?Blob;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__680178089 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    image : ?Blob;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__687994574 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__755349781 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    image : ?Blob;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__824673347 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    image : ?Blob;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__836197541 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__900116350 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__908907249 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__927391337 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    image : ?Blob;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__978650535 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Comment__979693106 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    image : ?Blob;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type Contributor__345803997 = {addedAt : Int; principal : Principal};
+type Contributor__444994620 = {addedAt : Int; principal : Principal};
+type Contributor__488372247 = {addedAt : Int; principal : Principal};
+type Contributor__545983791 = {addedAt : Int; principal : Principal};
+type Contributor__589004018 = {addedAt : Int; principal : Principal};
+type Contributor__727711414 = {addedAt : Int; principal : Principal};
+type Contributor__782103561 = {addedAt : Int; principal : Principal};
+type Conversation__176987232 =
+  {
+    createdAt : Int;
+    id : Nat;
+    lastMessageAt : Int;
+    participants : [Principal]
+  };
+type Conversation__24535018 =
+  {
+    createdAt : Int;
+    id : Nat;
+    lastMessageAt : Int;
+    participants : [Principal]
+  };
+type Conversation__615628266 =
+  {
+    createdAt : Int;
+    id : Nat;
+    lastMessageAt : Int;
+    participants : [Principal]
+  };
+type Conversation__693483447 =
+  {
+    createdAt : Timestamp__301639476;
+    id : Nat;
+    lastMessageAt : Timestamp__301639476;
+    participants : [UserId__158757552]
+  };
+type Conversation__704887615 =
+  {
+    createdAt : Int;
+    id : Nat;
+    lastMessageAt : Int;
+    participants : [Principal]
+  };
+type Conversation__873634928 =
+  {
+    createdAt : Int;
+    id : Nat;
+    lastMessageAt : Int;
+    participants : [Principal]
+  };
+type Data__788600287<K, V> =
+  {var count : Nat__402453670; kvs : [var ?(K, V)]};
+type ExternalBlob__220559234 = Blob;
+type HeadingNode__1035817480 =
+  {level : Nat; spans : [InlineSpan__1001789129]};
+type HeadingNode__112183758 = {level : Nat; spans : [InlineSpan__711037199]};
+type HeadingNode__130094720 = {level : Nat; spans : [InlineSpan__967786264]};
+type HeadingNode__142178135 = {level : Nat; spans : [InlineSpan__868802116]};
+type HeadingNode__161260338 = {level : Nat; spans : [InlineSpan__323319471]};
+type HeadingNode__418602821 = {level : Nat; spans : [InlineSpan__174525263]};
+type HeadingNode__884840633 = {level : Nat; spans : [InlineSpan__620460893]};
+type HeadingNode__90606370 = {level : Nat; spans : [InlineSpan__59595275]};
+type ImageBlock__1001529522 = {alt : ?Text; blob : Blob; caption : ?Text};
+type ImageBlock__1063202830 = {alt : ?Text; blob : Blob; caption : ?Text};
+type ImageNode__1064510009 = {alt : ?Text; blob : Blob; caption : ?Text};
+type ImageNode__216105228 = {alt : ?Text; blob : Blob; caption : ?Text};
+type ImageNode__272099783 = {alt : ?Text; blob : Blob; caption : ?Text};
+type ImageNode__415342312 = {alt : ?Text; blob : Blob; caption : ?Text};
+type ImageNode__571843358 = {alt : ?Text; blob : Blob; caption : ?Text};
+type ImageNode__640733550 =
+  {alt : ?Text; blob : ExternalBlob__220559234; caption : ?Text};
+type ImageNode__64364719 = {alt : ?Text; blob : Blob; caption : ?Text};
+type ImageNode__981127725 = {alt : ?Text; blob : Blob; caption : ?Text};
+type InlineSpan__1001789129 =
+  {bold : Bool; italic : Bool; link : ?Text; text : Text};
+type InlineSpan__174525263 =
+  {bold : Bool; italic : Bool; link : ?Text; text : Text};
+type InlineSpan__323319471 =
+  {bold : Bool; italic : Bool; link : ?Text; text : Text};
+type InlineSpan__59595275 =
+  {bold : Bool; italic : Bool; link : ?Text; text : Text};
+type InlineSpan__620460893 =
+  {bold : Bool; italic : Bool; link : ?Text; text : Text};
+type InlineSpan__711037199 =
+  {bold : Bool; italic : Bool; link : ?Text; text : Text};
+type InlineSpan__853409643 =
+  {bold : Bool; italic : Bool; link : ?Text; text : Text};
+type InlineSpan__868802116 =
+  {bold : Bool; italic : Bool; link : ?Text; text : Text};
+type InlineSpan__967786264 =
+  {bold : Bool; italic : Bool; link : ?Text; text : Text};
+type Internal__490304972<K, V> =
+  {children : [var ?Node__431649168<K, V>]; data : Data__788600287<K, V>};
+type Leaf__980843946<K, V> = {data : Data__788600287<K, V>};
+type List__150337535<T> =
+  {
+    var blockIndex : Nat__402453670;
+    var blocks : [var [var ?T]];
+    var elementIndex : Nat__402453670
+  };
+type List__971900258<T> = List__150337535<T>;
+type Map__708614415<K, V> = Map__971250969<K, V>;
+type Map__89396485<K, V> =
+  {var root : Node__431649168<K, V>; var size : Nat__402453670};
+type Map__971250969<K, V> = Map__89396485<K, V>;
+type Message__1014062263 =
+  {
+    body : Text;
+    conversationId : Nat;
+    createdAt : Int;
+    id : Nat;
+    recipient : Principal;
+    sender : Principal
+  };
+type Message__132399205 =
+  {
+    body : Text;
+    conversationId : Nat;
+    createdAt : Int;
+    id : Nat;
+    recipient : Principal;
+    sender : Principal
+  };
+type Message__211677559 =
+  {
+    body : Text;
+    conversationId : Nat;
+    createdAt : Int;
+    id : Nat;
+    recipient : Principal;
+    sender : Principal
+  };
+type Message__229784305 =
+  {
+    body : Text;
+    conversationId : Nat;
+    createdAt : Int;
+    id : Nat;
+    recipient : Principal;
+    sender : Principal
+  };
+type Message__279387659 =
+  {
+    body : Text;
+    conversationId : Nat;
+    createdAt : Int;
+    id : Nat;
+    recipient : Principal;
+    sender : Principal
+  };
+type Message__714344397 =
+  {
+    body : Text;
+    conversationId : Nat;
+    createdAt : Timestamp__301639476;
+    id : Nat;
+    recipient : UserId__158757552;
+    sender : UserId__158757552
+  };
+type Nat__402453670 = Nat__920180692;
+type Nat__920180692 = Nat;
+type NewActor__1002253789 =
+  {
+    aboutDocument : {var value : List__971900258<AboutNode__247266192>};
+    accessControlState : AccessControlState__484837745;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<(Text, Text), Category__12487314>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__680178089>;
+    contributors : Map__708614415<Principal, Contributor__589004018>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    pinnedPosts : Map__708614415<Principal, Nat>;
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__619428634>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__880884696>;
+    settings : {var value : Settings__522204088};
+    users : Map__708614415<Principal, User__733444533>
+  };
+type NewActor__1056258284 =
+  {
+    accessControlState : AccessControlState__306261120;
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<Text, Category__592596694>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__305657108>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__591607477>;
+    ribticklers : List__971900258<RibTickler__467678796>;
+    settings : {var value : Settings__274764649};
+    users : Map__708614415<Principal, User__894927722>
+  };
+type NewActor__1063750137 =
+  {
+    aboutBlocks : List__971900258<AboutBlock__975634478>;
+    accessControlState : AccessControlState__287620108;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<(Text, Text), Category__54696912>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__824673347>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    pinnedPosts : Map__708614415<Principal, Nat>;
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__620063517>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__65603864>;
+    settings : {var value : Settings__585768457};
+    users : Map__708614415<Principal, User__1069960849>
+  };
+type NewActor__1066478254 =
+  {
+    aboutDocument : {var value : List__971900258<AboutNode__201477604>};
+    accessControlState : AccessControlState__360864626;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<(Text, Text), Category__392760779>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__189340101>;
+    contributors : Map__708614415<Principal, Contributor__488372247>;
+    conversationByPair : Map__708614415<(Principal, Principal), Nat>;
+    conversationReads : Map__708614415<(Principal, Nat), Nat>;
+    conversations : Map__708614415<Nat, Conversation__615628266>;
+    messages : Map__708614415<Nat, Message__1014062263>;
+    nextCommentId : {var next : Nat};
+    nextConversationId : {var next : Nat};
+    nextMessageId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    nextTagId : {var next : Nat};
+    pinnedPosts : Map__708614415<Principal, Nat>;
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, NewPost__370875763>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__733973038>;
+    settings : {var value : Settings__78772962};
+    tagStore : Map__708614415<Text, [Tag__741151542]>;
+    users : Map__708614415<Principal, User__178554477>
+  };
+type NewActor__170174270 =
+  {
+    accessControlState : AccessControlState__977657133;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<(Text, Text), Category__107555397>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__900116350>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__925807480>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__775797779>;
+    settings : {var value : Settings__810279695};
+    users : Map__708614415<Principal, User__417288081>
+  };
+type NewActor__237791113 =
+  {
+    accessControlState : AccessControlState__5699184;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<Text, Category__199628769>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__503384378>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__92821659>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__634258667>;
+    settings : {var value : Settings__101765438};
+    users : Map__708614415<Principal, NewUser__291653373>
+  };
+type NewActor__269912 =
+  {
+    accessControlState : AccessControlState__726381554;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<Text, Category__450921725>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__908907249>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__869542025>;
+    ribticklers : List__971900258<RibTickler__89590826>;
+    settings : {var value : Settings__589678019};
+    users : Map__708614415<Principal, User__279459248>
+  };
+type NewActor__322549712 =
+  {
+    accessControlState : AccessControlState__482176106;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<Text, Category__693554875>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__485761485>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, NewPost__901803516>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__262272670>;
+    settings : {var value : Settings__952739367};
+    users : Map__708614415<Principal, User__761116172>
+  };
+type NewActor__324338690 =
+  {
+    aboutDocument : {var value : List__971900258<AboutNode__509714127>};
+    accessControlState : AccessControlState__855141782;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<(Text, Text), Category__818571136>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__755349781>;
+    contributors : Map__708614415<Principal, Contributor__727711414>;
+    conversationByPair : Map__708614415<(Principal, Principal), Nat>;
+    conversationReads : Map__708614415<(Principal, Nat), Nat>;
+    conversations : Map__708614415<Nat, Conversation__873634928>;
+    messages : Map__708614415<Nat, Message__229784305>;
+    nextCommentId : {var next : Nat};
+    nextConversationId : {var next : Nat};
+    nextMessageId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    nextTagId : {var next : Nat};
+    pinnedPosts : Map__708614415<Principal, Nat>;
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__470887294>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__422891543>;
+    settings : {var value : Settings__788837189};
+    tagStore : Map__708614415<Text, [Tag__148800892]>;
+    users : Map__708614415<Principal, NewUser__1003845987>
+  };
+type NewActor__358370540 =
+  {
+    accessControlState : AccessControlState__989500649;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<Text, Category__733724725>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__166380601>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__688282377>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__371320135>;
+    settings : {var value : Settings__267390424};
+    users : Map__708614415<Principal, User__1072191006>
+  };
+type NewActor__416082931 = OldActor__927544402;
+type NewActor__451465665 =
+  {
+    aboutDocument : {var value : List__971900258<AboutNode__621648146>};
+    accessControlState : AccessControlState__239833182;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<(Text, Text), Category__754004222>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__1048924952>;
+    contributors : Map__708614415<Principal, Contributor__545983791>;
+    conversationByPair : Map__708614415<(Principal, Principal), Nat>;
+    conversations : Map__708614415<Nat, Conversation__24535018>;
+    messages : Map__708614415<Nat, Message__132399205>;
+    nextCommentId : {var next : Nat};
+    nextConversationId : {var next : Nat};
+    nextMessageId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    pinnedPosts : Map__708614415<Principal, Nat>;
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__36101602>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__558090835>;
+    settings : {var value : Settings__888929346};
+    users : Map__708614415<Principal, User__906298424>
+  };
+type NewActor__458169980 =
+  {
+    categories : Map__708614415<Text, Category__887293027>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__274813198>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__77073548>;
+    ribticklers : List__971900258<RibTickler__976113478>;
+    settings : {var value : Settings__840396860};
+    users : Map__708614415<Principal, User__138055134>
+  };
+type NewActor__465997847 = OldActor__440635105;
+type NewActor__540605288 = OldActor__842609836;
+type NewActor__556041151 = OldActor__190834961;
+type NewActor__592897944 =
+  {
+    aboutDocument : {var value : List__971900258<AboutNode__1062877430>};
+    accessControlState : AccessControlState__770554610;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<(Text, Text), Category__120114168>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__3190591>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    pinnedPosts : Map__708614415<Principal, Nat>;
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__634668149>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__826680313>;
+    settings : {var value : Settings__918957537};
+    users : Map__708614415<Principal, User__26742454>
+  };
+type NewActor__665018719 = OldActor__358288849;
+type NewActor__699896734 =
+  {
+    aboutDocument : {var value : List__971900258<AboutNode__1004884906>};
+    accessControlState : AccessControlState__543114809;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<(Text, Text), Category__318963896>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__927391337>;
+    contributors : Map__708614415<Principal, Contributor__782103561>;
+    conversationByPair : Map__708614415<(Principal, Principal), Nat>;
+    conversationReads : Map__708614415<(Principal, Nat), Nat>;
+    conversations : Map__708614415<Nat, Conversation__176987232>;
+    messages : Map__708614415<Nat, Message__279387659>;
+    nextCommentId : {var next : Nat};
+    nextConversationId : {var next : Nat};
+    nextMessageId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    pinnedPosts : Map__708614415<Principal, Nat>;
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__773009068>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__768811573>;
+    settings : {var value : Settings__868715947};
+    users : Map__708614415<Principal, User__141221219>
+  };
+type NewActor__705149831 =
+  {
+    accessControlState : AccessControlState__632294918;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<Text, NewCategory__633714715>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__687994574>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__506199925>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__1047951519>;
+    settings : {var value : Settings__383707154};
+    users : Map__708614415<Principal, User__1062945011>
+  };
+type NewActor__756050636 =
+  {
+    accessControlState : AccessControlState__705875682;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<(Text, Text), Category__882721057>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__836197541>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__110620154>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__552072398>;
+    settings : {var value : Settings__125316283};
+    users : Map__708614415<Principal, User__877428867>
+  };
+type NewActor__80302459 =
+  {
+    accessControlState : AccessControlState__999074781;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<(Text, Text), Category__527419468>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__612394689>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    pinnedPosts : Map__708614415<Principal, Nat>;
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__6580833>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__662857092>;
+    settings : {var value : Settings__443514897};
+    users : Map__708614415<Principal, User__338118201>
+  };
+type NewActor__852001480 =
+  {
+    accessControlState : AccessControlState__332939798;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<(Text, Text), Category__951578199>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, NewComment__852901395>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__20771696>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__420913595>;
+    settings : {var value : Settings__564249681};
+    users : Map__708614415<Principal, User__116373875>
+  };
+type NewActor__917996678 =
+  {
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<Text, Category__259771218>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__256625844>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__63837666>;
+    ribticklers : List__971900258<RibTickler__98328786>;
+    settings : {var value : Settings__224376845};
+    users : Map__708614415<Principal, User__714737369>
+  };
+type NewActor__949499829 = OldActor__263139629;
+type NewActor__99086632 =
+  {
+    accessControlState : AccessControlState__1007070994;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<Text, Category__725695099>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__26061916>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__989362694>;
+    ribticklers : List__971900258<RibTickler__286722040>;
+    settings : {var value : Settings__310019090};
+    users : Map__708614415<Principal, User__235634514>
+  };
+type NewCategory__633714715 = {createdAt : Int; name : Text; parent : ?Text};
+type NewComment__852901395 =
+  {
+    author : Principal;
+    body : Text;
+    createdAt : Int;
+    id : Nat;
+    image : ?Blob;
+    parentId : ?Nat;
+    postId : Nat;
+    score : Int
+  };
+type NewPost__370875763 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [PostImage__97613935];
+    link : ?Text;
+    score : Int;
+    status : PostStatus__503130353;
+    tagIds : [Nat];
+    title : Text;
+    updatedAt : Int
+  };
+type NewPost__901803516 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [PostImage__715116473];
+    link : ?Text;
+    score : Int;
+    status : PostStatus__514061814;
+    title : Text;
+    updatedAt : Int
+  };
+type NewUser__1003845987 =
+  {
+    avatar : ?Blob;
+    description : Text;
+    id : Principal;
+    joinDate : Int;
+    klout : Int;
+    status : UserStatus__877270268;
+    username : Text
+  };
+type NewUser__291653373 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    klout : Int;
+    status : UserStatus__605032803;
+    username : Text
+  };
+type Node__431649168<K, V> =
+  {#internal : Internal__490304972<K, V>; #leaf : Leaf__980843946<K, V>};
+type OldActor__190834961 =
+  {
+    accessControlState : AccessControlState__237232917;
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<Text, Category__401614994>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__324322449>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__856467769>;
+    ribticklers : List__971900258<RibTickler__73019896>;
+    settings : {var value : Settings__730556198};
+    users : Map__708614415<Principal, User__348190052>
+  };
+type OldActor__194158751 =
+  {
+    accessControlState : AccessControlState__482176106;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<Text, Category__693554875>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__485761485>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, OldPost__770275503>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__262272670>;
+    settings : {var value : Settings__952739367};
+    users : Map__708614415<Principal, User__761116172>
+  };
+type OldActor__224863313 =
+  {
+    accessControlState : AccessControlState__726381554;
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<Text, Category__450921725>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__908907249>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__869542025>;
+    ribticklers : List__971900258<RibTickler__89590826>;
+    settings : {var value : Settings__589678019};
+    users : Map__708614415<Principal, User__279459248>
+  };
+type OldActor__263139629 =
+  {
+    accessControlState : AccessControlState__492429772;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<Text, Category__571786968>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__604835692>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__478289300>;
+    ribticklers : List__971900258<RibTickler__194551866>;
+    settings : {var value : Settings__103533769};
+    users : Map__708614415<Principal, User__119685825>
+  };
+type OldActor__281766694 =
+  {
+    accessControlState : AccessControlState__705875682;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<Text, Category__882721057>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__836197541>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__110620154>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__552072398>;
+    settings : {var value : Settings__125316283};
+    users : Map__708614415<Principal, User__877428867>
+  };
+type OldActor__284949976 =
+  {
+    accessControlState : AccessControlState__999074781;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<(Text, Text), Category__527419468>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__612394689>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__6580833>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__662857092>;
+    settings : {var value : Settings__443514897};
+    users : Map__708614415<Principal, User__338118201>
+  };
+type OldActor__291527786 =
+  {
+    accessControlState : AccessControlState__5699184;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<Text, Category__199628769>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__503384378>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__92821659>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__634258667>;
+    settings : {var value : Settings__101765438};
+    users : Map__708614415<Principal, OldUser__529297583>
+  };
+type OldActor__316805751 =
+  {
+    aboutDocument : {var value : List__971900258<AboutNode__201477604>};
+    accessControlState : AccessControlState__360864626;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<(Text, Text), Category__392760779>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__189340101>;
+    contributors : Map__708614415<Principal, Contributor__488372247>;
+    conversationByPair : Map__708614415<(Principal, Principal), Nat>;
+    conversationReads : Map__708614415<(Principal, Nat), Nat>;
+    conversations : Map__708614415<Nat, Conversation__615628266>;
+    messages : Map__708614415<Nat, Message__1014062263>;
+    nextCommentId : {var next : Nat};
+    nextConversationId : {var next : Nat};
+    nextMessageId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    pinnedPosts : Map__708614415<Principal, Nat>;
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__775289474>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__733973038>;
+    settings : {var value : Settings__78772962};
+    users : Map__708614415<Principal, User__178554477>
+  };
+type OldActor__328958846 =
+  {
+    accessControlState : AccessControlState__332939798;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<(Text, Text), Category__951578199>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__286728597>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__20771696>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__420913595>;
+    settings : {var value : Settings__564249681};
+    users : Map__708614415<Principal, User__116373875>
+  };
+type OldActor__358288849 =
+  {
+    accessControlState : AccessControlState__276991130;
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<Text, Category__1002989375>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__440199994>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__661365085>;
+    ribticklers : List__971900258<RibTickler__998081835>;
+    settings : {var value : Settings__187200504};
+    users : Map__708614415<Principal, User__446762078>
+  };
+type OldActor__370978442 =
+  {
+    aboutBlocks : List__971900258<AboutBlock__156879040>;
+    accessControlState : AccessControlState__770554610;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<(Text, Text), Category__120114168>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__3190591>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    pinnedPosts : Map__708614415<Principal, Nat>;
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__634668149>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__826680313>;
+    settings : {var value : Settings__918957537};
+    users : Map__708614415<Principal, User__26742454>
+  };
+type OldActor__393170828 = {};
+type OldActor__437581245 =
+  {
+    aboutDocument : {var value : List__971900258<AboutNode__509714127>};
+    accessControlState : AccessControlState__855141782;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<(Text, Text), Category__818571136>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__755349781>;
+    contributors : Map__708614415<Principal, Contributor__727711414>;
+    conversationByPair : Map__708614415<(Principal, Principal), Nat>;
+    conversationReads : Map__708614415<(Principal, Nat), Nat>;
+    conversations : Map__708614415<Nat, Conversation__873634928>;
+    messages : Map__708614415<Nat, Message__229784305>;
+    nextCommentId : {var next : Nat};
+    nextConversationId : {var next : Nat};
+    nextMessageId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    nextTagId : {var next : Nat};
+    pinnedPosts : Map__708614415<Principal, Nat>;
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__470887294>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__422891543>;
+    settings : {var value : Settings__788837189};
+    tagStore : Map__708614415<Text, [Tag__148800892]>;
+    users : Map__708614415<Principal, User__388787049>
+  };
+type OldActor__440635105 =
+  {
+    aboutDocument : {var value : List__971900258<AboutNode__545639376>};
+    accessControlState : AccessControlState__835418461;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<(Text, Text), Category__299778551>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__979693106>;
+    contributors : Map__708614415<Principal, Contributor__444994620>;
+    conversationByPair : Map__708614415<(Principal, Principal), Nat>;
+    conversationReads : Map__708614415<(Principal, Nat), Nat>;
+    conversations : Map__708614415<Nat, Conversation__704887615>;
+    messages : Map__708614415<Nat, Message__211677559>;
+    nextCommentId : {var next : Nat};
+    nextConversationId : {var next : Nat};
+    nextMessageId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    pinnedPosts : Map__708614415<Principal, Nat>;
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__631484250>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__184358227>;
+    settings : {var value : Settings__832771724};
+    users : Map__708614415<Principal, User__62416982>
+  };
+type OldActor__488948768 =
+  {
+    aboutDocument : {var value : List__971900258<AboutNode__621648146>};
+    accessControlState : AccessControlState__239833182;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<(Text, Text), Category__754004222>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__1048924952>;
+    contributors : Map__708614415<Principal, Contributor__545983791>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    pinnedPosts : Map__708614415<Principal, Nat>;
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__36101602>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__558090835>;
+    settings : {var value : Settings__888929346};
+    users : Map__708614415<Principal, User__906298424>
+  };
+type OldActor__497271115 =
+  {
+    aboutDocument : {var value : List__971900258<AboutNode__1004884906>};
+    accessControlState : AccessControlState__543114809;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<(Text, Text), Category__318963896>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__927391337>;
+    contributors : Map__708614415<Principal, Contributor__782103561>;
+    conversationByPair : Map__708614415<(Principal, Principal), Nat>;
+    conversations : Map__708614415<Nat, Conversation__176987232>;
+    messages : Map__708614415<Nat, Message__279387659>;
+    nextCommentId : {var next : Nat};
+    nextConversationId : {var next : Nat};
+    nextMessageId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    pinnedPosts : Map__708614415<Principal, Nat>;
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__773009068>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__768811573>;
+    settings : {var value : Settings__868715947};
+    users : Map__708614415<Principal, User__141221219>
+  };
+type OldActor__606302190 =
+  {
+    aboutDocument : {var value : List__971900258<AboutNode__247266192>};
+    accessControlState : AccessControlState__484837745;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<(Text, Text), Category__12487314>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__680178089>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    pinnedPosts : Map__708614415<Principal, Nat>;
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__619428634>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__880884696>;
+    settings : {var value : Settings__522204088};
+    users : Map__708614415<Principal, User__733444533>
+  };
+type OldActor__625272489 =
+  {
+    accessControlState : AccessControlState__632294918;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<Text, OldCategory__6515702>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__687994574>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__506199925>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__1047951519>;
+    settings : {var value : Settings__383707154};
+    users : Map__708614415<Principal, User__1062945011>
+  };
+type OldActor__693814973 =
+  {
+    categories : Map__708614415<Text, Category__259771218>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__256625844>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__63837666>;
+    ribticklers : List__971900258<RibTickler__98328786>;
+    settings : {var value : Settings__224376845};
+    users : Map__708614415<Principal, User__714737369>
+  };
+type OldActor__736350056 =
+  {
+    accessControlState : AccessControlState__989500649;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<Text, Category__733724725>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__166380601>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__688282377>;
+    ribticklers : List__971900258<RibTickler__371320135>;
+    settings : {var value : Settings__267390424};
+    users : Map__708614415<Principal, User__1072191006>
+  };
+type OldActor__741346433 =
+  {
+    accessControlState : AccessControlState__977657133;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<(Text, Text), Category__107555397>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__900116350>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__925807480>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__775797779>;
+    settings : {var value : Settings__810279695};
+    users : Map__708614415<Principal, User__417288081>
+  };
+type OldActor__767491214 =
+  {
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<Text, Category__592596694>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__305657108>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__591607477>;
+    ribticklers : List__971900258<RibTickler__467678796>;
+    settings : {var value : Settings__274764649};
+    users : Map__708614415<Principal, User__894927722>
+  };
+type OldActor__842609836 =
+  {
+    accessControlState : AccessControlState__424933031;
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<Text, Category__712176258>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__978650535>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__338333094>;
+    ribticklers : List__971900258<RibTickler__615809332>;
+    settings : {var value : Settings__138973558};
+    users : Map__708614415<Principal, User__610231765>
+  };
+type OldActor__851919292 =
+  {
+    accessControlState : AccessControlState__287620108;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<(Text, Text), Category__54696912>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__824673347>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    pinnedPosts : Map__708614415<Principal, Nat>;
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__620063517>;
+    restoreStaging :
+      {
+        var chunks : List__971900258<Blob>;
+        var expectedBytes : Nat;
+        var receivedBytes : Nat
+      };
+    ribticklers : List__971900258<RibTickler__65603864>;
+    settings : {var value : Settings__585768457};
+    users : Map__708614415<Principal, User__1069960849>
+  };
+type OldActor__927544402 =
+  {
+    accessControlState : AccessControlState__241766702;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<Text, Category__135007332>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__166355762>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, Post__470392281>;
+    ribticklers : List__971900258<RibTickler__250651863>;
+    settings : {var value : Settings__623909727};
+    users : Map__708614415<Principal, User__661394511>
+  };
+type OldActor__934428609 =
+  {
+    accessControlState : AccessControlState__1007070994;
+    adminClaimUsed : {var value : Bool};
+    adminResetUsed : {var value : Bool};
+    categories : Map__708614415<Text, Category__725695099>;
+    commentVotes : Map__708614415<(Nat, Principal), Int>;
+    comments : Map__708614415<Nat, Comment__26061916>;
+    nextCommentId : {var next : Nat};
+    nextPostId : {var next : Nat};
+    nextRibTicklerId : {var next : Nat};
+    postVotes : Map__708614415<(Nat, Principal), Int>;
+    posts : Map__708614415<Nat, OldPost__340308489>;
+    ribticklers : List__971900258<RibTickler__286722040>;
+    settings : {var value : Settings__310019090};
+    users : Map__708614415<Principal, User__235634514>
+  };
+type OldCategory__6515702 = {createdAt : Int; name : Text};
+type OldPost__340308489 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [Blob];
+    link : ?Text;
+    score : Int;
+    title : Text
+  };
+type OldPost__770275503 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [Blob];
+    link : ?Text;
+    score : Int;
+    status : PostStatus__514061814;
+    title : Text;
+    updatedAt : Int
+  };
+type OldUser__529297583 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    karma : Int;
+    status : UserStatus__605032803;
+    username : Text
+  };
+type PostImage__1066469650 = {blob : Blob; caption : ?Text; position : Nat};
+type PostImage__157292244 = {blob : Blob; caption : ?Text; position : Nat};
+type PostImage__188273871 = {blob : Blob; caption : ?Text; position : Nat};
+type PostImage__208969395 = {blob : Blob; caption : ?Text; position : Nat};
+type PostImage__318585185 = {blob : Blob; caption : ?Text; position : Nat};
+type PostImage__331877845 =
+  {blob : ExternalBlob__220559234; caption : ?Text; position : Nat};
+type PostImage__438804516 = {blob : Blob; caption : ?Text; position : Nat};
+type PostImage__607704643 = {blob : Blob; caption : ?Text; position : Nat};
+type PostImage__640769754 = {blob : Blob; caption : ?Text; position : Nat};
+type PostImage__667264851 = {blob : Blob; caption : ?Text; position : Nat};
+type PostImage__715116473 = {blob : Blob; caption : ?Text; position : Nat};
+type PostImage__901004724 = {blob : Blob; caption : ?Text; position : Nat};
+type PostImage__97613935 = {blob : Blob; caption : ?Text; position : Nat};
+type PostImage__986923259 = {blob : Blob; caption : ?Text; position : Nat};
+type PostStatus__1027702891 = {#draft; #published};
+type PostStatus__1046640551 = {#draft; #published};
+type PostStatus__118063494 = {#draft; #published};
+type PostStatus__231195139 = {#draft; #published};
+type PostStatus__270537786 = {#draft; #published};
+type PostStatus__307786646 = {#draft; #published};
+type PostStatus__30805917 = {#draft; #published};
+type PostStatus__405637447 = {#draft; #published};
+type PostStatus__448589093 = {#draft; #published};
+type PostStatus__454985336 = {#draft; #published};
+type PostStatus__503130353 = {#draft; #published};
+type PostStatus__514061814 = {#draft; #published};
+type PostStatus__54464563 = {#draft; #published};
+type PostStatus__647037788 = {#draft; #published};
+type PostStatus__726235910 = {#draft; #published};
+type PostStatus__782896510 = {#draft; #published};
+type PostStatus__824850289 = {#draft; #published};
+type PostStatus__990713469 = {#draft; #published};
+type Post__110620154 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [PostImage__667264851];
+    link : ?Text;
+    score : Int;
+    status : PostStatus__307786646;
+    title : Text;
+    updatedAt : Int
+  };
+type Post__20771696 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [PostImage__901004724];
+    link : ?Text;
+    score : Int;
+    status : PostStatus__30805917;
+    title : Text;
+    updatedAt : Int
+  };
+type Post__338333094 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [Blob];
+    link : ?Text;
+    score : Int;
+    title : Text
+  };
+type Post__36101602 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [PostImage__438804516];
+    link : ?Text;
+    score : Int;
+    status : PostStatus__647037788;
+    title : Text;
+    updatedAt : Int
+  };
+type Post__470392281 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [Blob];
+    link : ?Text;
+    score : Int;
+    title : Text
+  };
+type Post__470887294 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [PostImage__318585185];
+    link : ?Text;
+    score : Int;
+    status : PostStatus__990713469;
+    tagIds : [Nat];
+    title : Text;
+    updatedAt : Int
+  };
+type Post__478289300 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [Blob];
+    link : ?Text;
+    score : Int;
+    title : Text
+  };
+type Post__495728462 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [PostImage__331877845];
+    link : ?Text;
+    score : Int;
+    status : PostStatus__231195139;
+    tagIds : [Nat];
+    title : Text;
+    updatedAt : Int
+  };
+type Post__506199925 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [Blob];
+    link : ?Text;
+    score : Int;
+    status : PostStatus__405637447;
+    title : Text;
+    updatedAt : Int
+  };
+type Post__591607477 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [Blob];
+    link : ?Text;
+    score : Int;
+    title : Text
+  };
+type Post__619428634 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [PostImage__208969395];
+    link : ?Text;
+    score : Int;
+    status : PostStatus__118063494;
+    title : Text;
+    updatedAt : Int
+  };
+type Post__620063517 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [PostImage__1066469650];
+    link : ?Text;
+    score : Int;
+    status : PostStatus__54464563;
+    title : Text;
+    updatedAt : Int
+  };
+type Post__631484250 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [PostImage__188273871];
+    link : ?Text;
+    score : Int;
+    status : PostStatus__824850289;
+    title : Text;
+    updatedAt : Int
+  };
+type Post__634668149 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [PostImage__986923259];
+    link : ?Text;
+    score : Int;
+    status : PostStatus__454985336;
+    title : Text;
+    updatedAt : Int
+  };
+type Post__63837666 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [Blob];
+    link : ?Text;
+    score : Int;
+    title : Text
+  };
+type Post__6580833 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [PostImage__607704643];
+    link : ?Text;
+    score : Int;
+    status : PostStatus__448589093;
+    title : Text;
+    updatedAt : Int
+  };
+type Post__661365085 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [Blob];
+    link : ?Text;
+    score : Int;
+    title : Text
+  };
+type Post__688282377 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [Blob];
+    link : ?Text;
+    score : Int;
+    status : PostStatus__270537786;
+    title : Text;
+    updatedAt : Int
+  };
+type Post__77073548 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [Blob];
+    link : ?Text;
+    score : Int;
+    title : Text
+  };
+type Post__773009068 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [PostImage__640769754];
+    link : ?Text;
+    score : Int;
+    status : PostStatus__1046640551;
+    title : Text;
+    updatedAt : Int
+  };
+type Post__775289474 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [PostImage__97613935];
+    link : ?Text;
+    score : Int;
+    status : PostStatus__503130353;
+    title : Text;
+    updatedAt : Int
+  };
+type Post__856467769 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [Blob];
+    link : ?Text;
+    score : Int;
+    title : Text
+  };
+type Post__869542025 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [Blob];
+    link : ?Text;
+    score : Int;
+    title : Text
+  };
+type Post__925807480 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [PostImage__157292244];
+    link : ?Text;
+    score : Int;
+    status : PostStatus__726235910;
+    title : Text;
+    updatedAt : Int
+  };
+type Post__92821659 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [Blob];
+    link : ?Text;
+    score : Int;
+    status : PostStatus__1027702891;
+    title : Text;
+    updatedAt : Int
+  };
+type Post__989362694 =
+  {
+    author : Principal;
+    body : Text;
+    category : Text;
+    commentCount : Nat;
+    createdAt : Int;
+    id : Nat;
+    images : [Blob];
+    link : ?Text;
+    score : Int;
+    status : PostStatus__782896510;
+    title : Text;
+    updatedAt : Int
+  };
+type RibTickler__1047951519 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__184358227 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__194551866 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__250651863 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__262272670 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__286722040 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__371320135 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__382963050 =
+  {createdAt : Int; id : Nat; image : ExternalBlob__220559234};
+type RibTickler__420913595 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__422891543 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__467678796 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__552072398 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__558090835 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__615809332 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__634258667 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__65603864 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__662857092 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__73019896 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__733973038 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__768811573 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__775797779 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__826680313 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__880884696 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__89590826 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__976113478 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__98328786 = {createdAt : Int; id : Nat; image : Blob};
+type RibTickler__998081835 = {createdAt : Int; id : Nat; image : Blob};
+type Settings__101765438 =
+  {defaultSort : SortMode__631522979; maxPostLength : Nat; siteName : Text};
+type Settings__103533769 =
+  {defaultSort : SortMode__841245344; maxPostLength : Nat; siteName : Text};
+type Settings__125316283 =
+  {defaultSort : SortMode__380289708; maxPostLength : Nat; siteName : Text};
+type Settings__138973558 =
+  {defaultSort : SortMode__1006090644; maxPostLength : Nat; siteName : Text};
+type Settings__187200504 =
+  {defaultSort : SortMode__909399956; maxPostLength : Nat; siteName : Text};
+type Settings__224376845 =
+  {defaultSort : SortMode__969739605; maxPostLength : Nat; siteName : Text};
+type Settings__267390424 =
+  {defaultSort : SortMode__950436640; maxPostLength : Nat; siteName : Text};
+type Settings__274764649 =
+  {defaultSort : SortMode__250211919; maxPostLength : Nat; siteName : Text};
+type Settings__310019090 =
+  {defaultSort : SortMode__466060379; maxPostLength : Nat; siteName : Text};
+type Settings__383707154 =
+  {defaultSort : SortMode__119877451; maxPostLength : Nat; siteName : Text};
+type Settings__443514897 =
+  {defaultSort : SortMode__282393429; maxPostLength : Nat; siteName : Text};
+type Settings__522204088 =
+  {defaultSort : SortMode__54688403; maxPostLength : Nat; siteName : Text};
+type Settings__564249681 =
+  {defaultSort : SortMode__819418047; maxPostLength : Nat; siteName : Text};
+type Settings__585768457 =
+  {defaultSort : SortMode__834807004; maxPostLength : Nat; siteName : Text};
+type Settings__589678019 =
+  {defaultSort : SortMode__634635652; maxPostLength : Nat; siteName : Text};
+type Settings__623909727 =
+  {defaultSort : SortMode__302536876; maxPostLength : Nat; siteName : Text};
+type Settings__730556198 =
+  {defaultSort : SortMode__346333040; maxPostLength : Nat; siteName : Text};
+type Settings__78772962 =
+  {defaultSort : SortMode__25705617; maxPostLength : Nat; siteName : Text};
+type Settings__788837189 =
+  {defaultSort : SortMode__332047430; maxPostLength : Nat; siteName : Text};
+type Settings__810279695 =
+  {defaultSort : SortMode__912646686; maxPostLength : Nat; siteName : Text};
+type Settings__831483091 =
+  {defaultSort : SortMode__16892987; maxPostLength : Nat; siteName : Text};
+type Settings__832771724 =
+  {defaultSort : SortMode__154045694; maxPostLength : Nat; siteName : Text};
+type Settings__840396860 =
+  {defaultSort : SortMode__485426652; maxPostLength : Nat; siteName : Text};
+type Settings__868715947 =
+  {defaultSort : SortMode__256901203; maxPostLength : Nat; siteName : Text};
+type Settings__888929346 =
+  {defaultSort : SortMode__507740976; maxPostLength : Nat; siteName : Text};
+type Settings__918957537 =
+  {defaultSort : SortMode__409060972; maxPostLength : Nat; siteName : Text};
+type Settings__952739367 =
+  {defaultSort : SortMode__922239450; maxPostLength : Nat; siteName : Text};
+type SortMode__1006090644 = {#hot; #new; #top};
+type SortMode__119877451 = {#hot; #new; #top};
+type SortMode__154045694 = {#hot; #new; #top};
+type SortMode__16892987 = {#hot; #new; #top};
+type SortMode__250211919 = {#hot; #new; #top};
+type SortMode__256901203 = {#hot; #new; #top};
+type SortMode__25705617 = {#hot; #new; #top};
+type SortMode__282393429 = {#hot; #new; #top};
+type SortMode__302536876 = {#hot; #new; #top};
+type SortMode__332047430 = {#hot; #new; #top};
+type SortMode__346333040 = {#hot; #new; #top};
+type SortMode__380289708 = {#hot; #new; #top};
+type SortMode__409060972 = {#hot; #new; #top};
+type SortMode__466060379 = {#hot; #new; #top};
+type SortMode__485426652 = {#hot; #new; #top};
+type SortMode__507740976 = {#hot; #new; #top};
+type SortMode__54688403 = {#hot; #new; #top};
+type SortMode__631522979 = {#hot; #new; #top};
+type SortMode__634635652 = {#hot; #new; #top};
+type SortMode__819418047 = {#hot; #new; #top};
+type SortMode__834807004 = {#hot; #new; #top};
+type SortMode__841245344 = {#hot; #new; #top};
+type SortMode__909399956 = {#hot; #new; #top};
+type SortMode__912646686 = {#hot; #new; #top};
+type SortMode__922239450 = {#hot; #new; #top};
+type SortMode__950436640 = {#hot; #new; #top};
+type SortMode__969739605 = {#hot; #new; #top};
+type Tag__148800892 = {createdAt : Int; id : Nat; name : Text};
+type Tag__547231146 = {createdAt : Int; id : Nat; name : Text};
+type Tag__741151542 = {createdAt : Int; id : Nat; name : Text};
+type TextElement__12100789 =
+  {
+    #bullets : [[InlineSpan__59595275]];
+    #heading : {level : Nat; spans : [InlineSpan__59595275]};
+    #paragraph : [InlineSpan__59595275]
+  };
+type TextElement__507377834 =
+  {
+    #bullets : [[InlineSpan__853409643]];
+    #heading : {level : Nat; spans : [InlineSpan__853409643]};
+    #paragraph : [InlineSpan__853409643]
+  };
+type Timestamp__301639476 = Int;
+type UserId__158757552 = Principal;
+type UserRole__1043705541 = {#admin; #guest; #user};
+type UserRole__146017197 = {#admin; #guest; #user};
+type UserRole__161878214 = {#admin; #guest; #user};
+type UserRole__182222901 = {#admin; #guest; #user};
+type UserRole__241095874 = {#admin; #guest; #user};
+type UserRole__256279894 = {#admin; #guest; #user};
+type UserRole__278199357 = {#admin; #guest; #user};
+type UserRole__283607453 = {#admin; #guest; #user};
+type UserRole__396863615 = {#admin; #guest; #user};
+type UserRole__453411650 = {#admin; #guest; #user};
+type UserRole__454529321 = {#admin; #guest; #user};
+type UserRole__563258213 = {#admin; #guest; #user};
+type UserRole__587273382 = {#admin; #guest; #user};
+type UserRole__588172888 = {#admin; #guest; #user};
+type UserRole__637619248 = {#admin; #guest; #user};
+type UserRole__642900284 = {#admin; #guest; #user};
+type UserRole__722930509 = {#admin; #guest; #user};
+type UserRole__727020123 = {#admin; #guest; #user};
+type UserRole__778770049 = {#admin; #guest; #user};
+type UserRole__842159967 = {#admin; #guest; #user};
+type UserRole__869643639 = {#admin; #guest; #user};
+type UserRole__878589887 = {#admin; #guest; #user};
+type UserRole__897112001 = {#admin; #guest; #user};
+type UserRole__898470527 = {#admin; #guest; #user};
+type UserRole__920146825 = {#admin; #guest; #user};
+type UserStatus__1009220396 = {#active; #banned; #suspended};
+type UserStatus__110417962 = {#active; #banned; #suspended};
+type UserStatus__172773233 = {#active; #banned; #suspended};
+type UserStatus__173266198 = {#active; #banned; #suspended};
+type UserStatus__196604234 = {#active; #banned; #suspended};
+type UserStatus__269080202 = {#active; #banned; #suspended};
+type UserStatus__274100190 = {#active; #banned; #suspended};
+type UserStatus__30193078 = {#active; #banned; #suspended};
+type UserStatus__32437812 = {#active; #banned; #suspended};
+type UserStatus__357071070 = {#active; #banned; #suspended};
+type UserStatus__357598751 = {#active; #banned; #suspended};
+type UserStatus__362429389 = {#active; #banned; #suspended};
+type UserStatus__449226583 = {#active; #banned; #suspended};
+type UserStatus__452557094 = {#active; #banned; #suspended};
+type UserStatus__459136970 = {#active; #banned; #suspended};
+type UserStatus__486369504 = {#active; #banned; #suspended};
+type UserStatus__487568518 = {#active; #banned; #suspended};
+type UserStatus__492048044 = {#active; #banned; #suspended};
+type UserStatus__591319754 = {#active; #banned; #suspended};
+type UserStatus__600848662 = {#active; #banned; #suspended};
+type UserStatus__605032803 = {#active; #banned; #suspended};
+type UserStatus__630825901 = {#active; #banned; #suspended};
+type UserStatus__649150516 = {#active; #banned; #suspended};
+type UserStatus__836562572 = {#active; #banned; #suspended};
+type UserStatus__877270268 = {#active; #banned; #suspended};
+type UserStatus__896837046 = {#active; #banned; #suspended};
+type UserStatus__999731787 = {#active; #banned; #suspended};
+type User__1062945011 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    karma : Int;
+    status : UserStatus__836562572;
+    username : Text
+  };
+type User__1069960849 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    klout : Int;
+    status : UserStatus__172773233;
+    username : Text
+  };
+type User__1072191006 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    karma : Int;
+    status : UserStatus__110417962;
+    username : Text
+  };
+type User__116373875 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    klout : Int;
+    status : UserStatus__269080202;
+    username : Text
+  };
+type User__119685825 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    karma : Int;
+    status : UserStatus__1009220396;
+    username : Text
+  };
+type User__138055134 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    karma : Int;
+    status : UserStatus__30193078;
+    username : Text
+  };
+type User__141221219 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    klout : Int;
+    status : UserStatus__362429389;
+    username : Text
+  };
+type User__178554477 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    klout : Int;
+    status : UserStatus__459136970;
+    username : Text
+  };
+type User__235634514 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    karma : Int;
+    status : UserStatus__591319754;
+    username : Text
+  };
+type User__26742454 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    klout : Int;
+    status : UserStatus__32437812;
+    username : Text
+  };
+type User__279459248 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    karma : Int;
+    status : UserStatus__999731787;
+    username : Text
+  };
+type User__338118201 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    klout : Int;
+    status : UserStatus__357071070;
+    username : Text
+  };
+type User__348190052 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    karma : Int;
+    status : UserStatus__630825901;
+    username : Text
+  };
+type User__388787049 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    klout : Int;
+    status : UserStatus__877270268;
+    username : Text
+  };
+type User__417288081 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    klout : Int;
+    status : UserStatus__486369504;
+    username : Text
+  };
+type User__446762078 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    karma : Int;
+    status : UserStatus__452557094;
+    username : Text
+  };
+type User__610231765 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    karma : Int;
+    status : UserStatus__487568518;
+    username : Text
+  };
+type User__62416982 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    klout : Int;
+    status : UserStatus__449226583;
+    username : Text
+  };
+type User__661394511 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    karma : Int;
+    status : UserStatus__173266198;
+    username : Text
+  };
+type User__714737369 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    karma : Int;
+    status : UserStatus__196604234;
+    username : Text
+  };
+type User__733444533 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    klout : Int;
+    status : UserStatus__492048044;
+    username : Text
+  };
+type User__761116172 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    klout : Int;
+    status : UserStatus__649150516;
+    username : Text
+  };
+type User__877428867 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    klout : Int;
+    status : UserStatus__896837046;
+    username : Text
+  };
+type User__894927722 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    karma : Int;
+    status : UserStatus__600848662;
+    username : Text
+  };
+type User__906298424 =
+  {
+    avatar : ?Blob;
+    id : Principal;
+    joinDate : Int;
+    klout : Int;
+    status : UserStatus__274100190;
+    username : Text
+  };
+type User__98118558 =
+  {
+    avatar : ?ExternalBlob__220559234;
+    description : Text;
+    id : Principal;
+    joinDate : Int;
+    klout : Int;
+    status : UserStatus__357598751;
+    username : Text
+  };
+type VideoBlock__210080462 = {title : ?Text; videoId : Text};
+type VideoBlock__807083283 = {title : ?Text; videoId : Text};
+type VideoNode__1002522483 = {title : ?Text; videoId : Text};
+type VideoNode__1022072835 = {title : ?Text; videoId : Text};
+type VideoNode__1033355482 = {title : ?Text; videoId : Text};
+type VideoNode__32748466 = {title : ?Text; videoId : Text};
+type VideoNode__504037481 = {title : ?Text; videoId : Text};
+type VideoNode__616789686 = {title : ?Text; videoId : Text};
+type VideoNode__646134488 = {title : ?Text; videoId : Text};
+type VideoNode__838234201 = {title : ?Text; videoId : Text};
+{
+  "20260825_120000" : (old : OldActor__393170828) -> NewActor__458169980;
+  "20260825_130000" : (old : OldActor__693814973) -> NewActor__917996678;
+  "20260907_000000" : (old : OldActor__767491214) -> NewActor__1056258284;
+  "20260908_000000" : (old : OldActor__842609836) -> NewActor__540605288;
+  "20260910_000000" : (old : OldActor__190834961) -> NewActor__556041151;
+  "20260917_000000" : (old : OldActor__358288849) -> NewActor__665018719;
+  "20260919_000000" : (old : OldActor__224863313) -> NewActor__269912;
+  "20260927_000000" : (old : OldActor__263139629) -> NewActor__949499829;
+  "20261006_000000" : (old : OldActor__927544402) -> NewActor__416082931;
+  "20261007_000000" : (old : OldActor__934428609) -> NewActor__99086632;
+  "20261008_000000" : (old : OldActor__736350056) -> NewActor__358370540;
+  "20261009_000000" : (old : OldActor__625272489) -> NewActor__705149831;
+  "20261010_000000" : (old : OldActor__291527786) -> NewActor__237791113;
+  "20261011_000000" : (old : OldActor__194158751) -> NewActor__322549712;
+  "20261012_000000" : (old : OldActor__281766694) -> NewActor__756050636;
+  "20261031_000000" : (old : OldActor__741346433) -> NewActor__170174270;
+  "20261031_120000" : (old : OldActor__328958846) -> NewActor__852001480;
+  "20261031_180000" : (old : OldActor__284949976) -> NewActor__80302459;
+  "20261129_120000" : (old : OldActor__851919292) -> NewActor__1063750137;
+  "20261129_180000" : (old : OldActor__370978442) -> NewActor__592897944;
+  "20261129_200000" : (old : OldActor__606302190) -> NewActor__1002253789;
+  "20261130_000000" : (old : OldActor__488948768) -> NewActor__451465665;
+  "20261201_000000" : (old : OldActor__497271115) -> NewActor__699896734;
+  "20261202_000000" : (old : OldActor__440635105) -> NewActor__465997847;
+  "20261203_000000" : (old : OldActor__316805751) -> NewActor__1066478254;
+  "20261212_000000" : (old : OldActor__437581245) -> NewActor__324338690
+}
+actor  {
+  stable aboutDocument : {var value : List__971900258<AboutNode__484821276>};
+  stable accessControlState :
+    {
+      var adminAssigned : Bool;
+      userRoles : Map__708614415<Principal, UserRole__256279894>
+    };
+  stable adminClaimUsed : {var value : Bool};
+  stable adminResetUsed : {var value : Bool};
+  stable categories :
+    {
+      var root : Node__431649168<CategoryKey__997500556, Category__349932887>;
+      var size : Nat__402453670
+    };
+  stable commentVotes :
+    {
+      var root : Node__431649168<(Nat, Principal), Int>;
+      var size : Nat__402453670
+    };
+  stable comments :
+    {
+      var root : Node__431649168<Nat, Comment__455430074>;
+      var size : Nat__402453670
+    };
+  stable contributors :
+    {
+      var root : Node__431649168<Principal, Contributor__345803997>;
+      var size : Nat__402453670
+    };
+  stable conversationByPair :
+    {
+      var root : Node__431649168<(Principal, Principal), Nat>;
+      var size : Nat__402453670
+    };
+  stable conversationReads :
+    {
+      var root : Node__431649168<(Principal, Nat), Nat>;
+      var size : Nat__402453670
+    };
+  stable conversations :
+    {
+      var root : Node__431649168<Nat, Conversation__693483447>;
+      var size : Nat__402453670
+    };
+  stable messages :
+    {
+      var root : Node__431649168<Nat, Message__714344397>;
+      var size : Nat__402453670
+    };
+  stable nextCommentId : {var next : Nat};
+  stable nextConversationId : {var next : Nat};
+  stable nextMessageId : {var next : Nat};
+  stable nextPostId : {var next : Nat};
+  stable nextRibTicklerId : {var next : Nat};
+  stable nextTagId : {var next : Nat};
+  stable pinnedPosts :
+    {var root : Node__431649168<Principal, Nat>; var size : Nat__402453670};
+  stable postVotes :
+    {
+      var root : Node__431649168<(Nat, Principal), Int>;
+      var size : Nat__402453670
+    };
+  stable posts :
+    {
+      var root : Node__431649168<Nat, Post__495728462>;
+      var size : Nat__402453670
+    };
+  stable restoreStaging :
+    {
+      var chunks : List__971900258<Blob>;
+      var expectedBytes : Nat;
+      var receivedBytes : Nat
+    };
+  stable ribticklers :
+    {
+      var blockIndex : Nat__402453670;
+      var blocks : [var [var ?RibTickler__382963050]];
+      var elementIndex : Nat__402453670
+    };
+  stable settings : {var value : Settings__831483091};
+  stable tagStore :
+    {
+      var root : Node__431649168<Text, [Tag__547231146]>;
+      var size : Nat__402453670
+    };
+  stable users :
+    {
+      var root : Node__431649168<Principal, User__98118558>;
+      var size : Nat__402453670
+    }
+};

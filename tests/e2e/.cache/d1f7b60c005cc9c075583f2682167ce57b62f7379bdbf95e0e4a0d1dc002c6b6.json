@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-12T17:33:16.423Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap combobox \"Category\"",
+        "target": {
+          "role": "combobox",
+          "name": "Category"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap option \"Clothing\"",
+        "target": {
+          "role": "option",
+          "name": "Clothing"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "edit-post-category-change-clears-tag.e2e.ts::edit-post-category-change-clears-tag",
+      "targetId": "web",
+      "instructionDigest": "650db096c63727df0107a7fa4b983744fab1a67c3945611b628fb24e7fa4edac",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "On the Edit post form for \"Tagged Afghan\", opened the Category combobox and selected Clothing. The combobox now reads \"Clothing\"; the Crochet tag button is no longer pressed (tag selection cleared). Did not save or select the Crochet tag.",
+    "startPath": "/post/0",
+    "endPath": "/post/0",
+    "endAnchors": [
+      {
+        "text": "Clothing"
+      },
+      {
+        "role": "button",
+        "name": "Crochet"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Afghans"
+      },
+      {
+        "role": "button",
+        "name": "Crochet",
+        "states": [
+          "pressed"
+        ]
+      }
+    ],
+    "endWaitMs": 10732,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

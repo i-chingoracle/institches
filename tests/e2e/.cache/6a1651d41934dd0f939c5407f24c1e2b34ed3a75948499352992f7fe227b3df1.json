@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-10T16:37:02.757Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"Granny Square Blanket\" into textbox \"Title\"",
+        "target": {
+          "role": "textbox",
+          "name": "Title",
+          "placeholder": "Give your post a clear title"
+        },
+        "value": "Granny Square Blanket"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Publish\"",
+        "target": {
+          "role": "button",
+          "name": "Publish"
+        }
+      },
+      {
+        "name": "type",
+        "summary": "type \"A granny square blanket project.\" into textbox \"Body\"",
+        "target": {
+          "role": "textbox",
+          "name": "Body",
+          "placeholder": "Tell the community about your project, pattern, or idea…"
+        },
+        "value": "A granny square blanket project."
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Publish\"",
+        "target": {
+          "role": "button",
+          "name": "Publish"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "create-post-tags-gated.e2e.ts::create-post-tags-gated",
+      "targetId": "web",
+      "instructionDigest": "b0a7652e7b4e5647b8107ece814137b5c4f7161594db8725fbef4d938c0021dc",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Filled the Title with \"Granny Square Blanket\" (Publish status, Afghans category, Crochet tag already set). The first Publish press was rejected for missing body text, so I added a short body and pressed Publish again. The app navigated to /post/0 showing the published post \"Granny Square Blanket\" w…",
+    "startPath": "/create-post",
+    "endPath": "/post/0",
+    "endAnchors": [
+      {
+        "role": "button",
+        "name": "Upvote"
+      },
+      {
+        "role": "button",
+        "name": "Downvote"
+      },
+      {
+        "role": "link",
+        "name": "Afghans"
+      },
+      {
+        "role": "link",
+        "name": "Crochet"
+      },
+      {
+        "role": "heading",
+        "name": "Granny Square Blanket"
+      },
+      {
+        "text": "just now"
+      },
+      {
+        "text": "0 comments"
+      },
+      {
+        "role": "button",
+        "name": "Pin"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Create a post"
+      },
+      {
+        "text": "Share a project, pattern, or link with the In Stitches community."
+      },
+      {
+        "text": "Status"
+      },
+      {
+        "role": "radio",
+        "name": "Publish",
+        "states": [
+          "checked"
+        ]
+      },
+      {
+        "role": "radio",
+        "name": "Draft"
+      },
+      {
+        "text": "Published posts are visible to everyone in the community."
+      },
+      {
+        "text": "Title"
+      },
+      {
+        "role": "textbox",
+        "name": "Title",
+        "placeholder": "Give your post a clear title"
+      }
+    ],
+    "endWaitMs": 11719,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

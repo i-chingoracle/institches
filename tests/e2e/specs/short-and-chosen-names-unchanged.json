@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "short-and-chosen-names-unchanged",
+    "kind": "interactive",
+    "goal": "A member-chosen name displays unchanged on the feed and profile while the Admin area keeps the full untruncated name",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Set your profile name to Marguerite and press Save",
+      "Create a post titled Lace Edging Notes and press Publish",
+      "Open your profile"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "In Stitches"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Marguerite"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Lace Edging Notes"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Marguerite"
+      },
+      {
+        "afterStep": 2,
+        "expectNoText": "Marguerit…"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Marguerite"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Lace Edging Notes"
+      }
+    ]
+  }
+}

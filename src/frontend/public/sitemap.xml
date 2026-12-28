@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>/</loc>
+  </url>
+  <url>
+    <loc>/post/:id</loc>
+  </url>
+  <url>
+    <loc>/user/:username</loc>
+  </url>
+  <url>
+    <loc>/category/:name</loc>
+  </url>
+  <url>
+    <loc>/create-post</loc>
+  </url>
+  <url>
+    <loc>/admin</loc>
+  </url>
+  <url>
+    <loc>/ribtickler</loc>
+  </url>
+</urlset>

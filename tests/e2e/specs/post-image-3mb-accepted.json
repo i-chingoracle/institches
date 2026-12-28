@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "post-image-3mb-accepted",
+    "kind": "interactive",
+    "goal": "A post image under 3 MB is accepted and saved with the post",
+    "requirementIndexes": [
+      0
+    ],
+    "acceptanceCriteriaIndexes": [
+      0
+    ],
+    "steps": [
+      "Sign in",
+      "Press Create Post",
+      "Add a post titled Big Photo Post with the body A post with a large image",
+      "Upload fixtures/post-photo.png to the Post images file input",
+      "Press Publish",
+      "Open the post titled Big Photo Post"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Create Post"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Create a post"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Big Photo Post"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Images (1/4)"
+      },
+      {
+        "afterStep": 3,
+        "expectNoText": "That image is too large"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Big Photo Post"
+      },
+      {
+        "afterStep": 5,
+        "expectText": "A post with a large image"
+      }
+    ],
+    "fixtures": [
+      {
+        "kind": "png",
+        "name": "post-photo.png",
+        "sizeKb": 2500
+      }
+    ]
+  }
+}

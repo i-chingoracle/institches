@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-12T15:09:02.364Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Your profile\"",
+        "target": {
+          "role": "link",
+          "name": "Your profile"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "short-and-chosen-names-unchanged.e2e.ts::short-and-chosen-names-unchanged",
+      "targetId": "web",
+      "instructionDigest": "57a438c96accbdd08e07f3c8c4a1368498208cf32f9b7f2ee7c558995899845b",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped \"Your profile\" in the nav; the profile page at /user/Marguerite opened, showing heading \"Marguerite\", avatar \"M\", principal ID, and the Posts tab listing \"Lace Edging Notes\" and \"First Stitch Sampler\".",
+    "startPath": "/post/1",
+    "endPath": "/user/Marguerite?sort=newest&draftSort=newest&tab=posts",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Marguerite"
+      },
+      {
+        "text": "0 Klout"
+      },
+      {
+        "text": "Principal ID"
+      },
+      {
+        "role": "button",
+        "name": "Edit profile"
+      },
+      {
+        "role": "tab",
+        "name": "Posts",
+        "states": [
+          "selected"
+        ]
+      },
+      {
+        "role": "tab",
+        "name": "Comments"
+      },
+      {
+        "role": "button",
+        "name": "Newest first",
+        "states": [
+          "pressed"
+        ]
+      },
+      {
+        "role": "button",
+        "name": "Oldest first"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "button",
+        "name": "Upvote"
+      },
+      {
+        "role": "button",
+        "name": "Downvote"
+      },
+      {
+        "role": "link",
+        "name": "u/Marguerite"
+      },
+      {
+        "text": "just now"
+      },
+      {
+        "text": "Notes on lace edging patterns."
+      },
+      {
+        "role": "heading",
+        "name": "Comments"
+      },
+      {
+        "role": "textbox",
+        "name": "Share your thoughts…",
+        "placeholder": "Share your thoughts…"
+      },
+      {
+        "role": "button",
+        "name": "Add image"
+      }
+    ],
+    "endWaitMs": 10805,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

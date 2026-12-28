@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "create-post-tags-gated",
+    "kind": "interactive",
+    "goal": "On Create Post, no tags show until a category is chosen, then only that category's tags appear and the chosen tag is saved with the post",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Press Create Post",
+      "Choose the category Afghans",
+      "Select the tag Crochet",
+      "Add a post titled Granny Square Blanket and press Publish"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "In Stitches"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Create a post"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "No tags are available yet."
+      },
+      {
+        "afterStep": 1,
+        "expectNoText": "Crochet"
+      },
+      {
+        "afterStep": 1,
+        "expectNoText": "Knitting"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Crochet"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Knitting"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Crochet"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Granny Square Blanket"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Crochet"
+      }
+    ]
+  }
+}

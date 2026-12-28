@@ -1,0 +1,262 @@
+{
+  "version": 1,
+  "flows": {
+    "beta-label-header": {
+      "flowId": "beta-label-header",
+      "specDigest": "4cf77c3f40d2139872df5657f2b915f689d56ea1b33a3e70a8a6151217c9978d",
+      "status": "recorded",
+      "recordedAt": "2026-12-15T20:28:21.057Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [],
+      "ranAfter": [],
+      "ranWith": [],
+      "passedTree": "7ec3ba616fdba6725e489505435d351e9abbc96a",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "comment-image-2mb-limit": {
+      "flowId": "comment-image-2mb-limit",
+      "specDigest": "5a8e0408e8cc3da242e630366617f8db40cb9004a17434c0409548cd9e62573e",
+      "status": "record-failed",
+      "recordedAt": "2026-12-15T20:34:10.904Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "bddf3766f66dea34b6624af44c54ea85a5af35e0f577b386aa2fdad34ab65c5c.json"
+      ]
+    },
+    "create-post-tags-gated": {
+      "flowId": "create-post-tags-gated",
+      "specDigest": "a59590235f965ee8424129ad957203e2797ec0598a1c2ca5552f56af8b796536",
+      "status": "recorded",
+      "recordedAt": "2026-12-10T16:37:21.954Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "d4558bb541f2a63c71e90559c0606cf23beb8d60ba8c702e7d162d5e31101ada.json",
+        "350f267122e5c6eedf1c5ef64669a06e32b6143a4caea842bcd148ab7163c1b3.json",
+        "30e6a9a4eef81e05b3ae927a758a8a5b07b98b3771ddf1f686b257843d5e7409.json",
+        "54f900852f7139fd02e2a6fc9bc505d6993c0ea8232462afe7980355d3036ac0.json",
+        "6a1651d41934dd0f939c5407f24c1e2b34ed3a75948499352992f7fe227b3df1.json"
+      ],
+      "ranAfter": [],
+      "ranWith": [],
+      "passedTree": "7ec3ba616fdba6725e489505435d351e9abbc96a",
+      "visitedPaths": [
+        "/",
+        "/create-post",
+        "/post/0"
+      ]
+    },
+    "create-post-tags-other-category": {
+      "flowId": "create-post-tags-other-category",
+      "specDigest": "c140176e8d154da276c30b55c9a449a6c4e864ea6489779f8ae1db63a51a6578",
+      "status": "recorded",
+      "recordedAt": "2026-12-10T16:37:21.955Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "b543926dc5a640b920880c769660092121d78bd4b551e216c29755dac7207da8.json",
+        "2732d7f33203c9d7164df3b52eb15642dafcf3bf33ae8f98f97f8295d986b9c7.json",
+        "e92c544ef3bac0eed97386d372cf6227dcd1e773c9b3e0f973db9d1910b852dd.json",
+        "d50ae14d4f05066c45805556694c82f12f28f2ccb26c2cd7d765d64e669d68ec.json",
+        "ffc99fe5aa6e175931f6223797efead4b8c99aca74718c8e54d28e8885bf15b1.json"
+      ],
+      "ranAfter": [
+        "create-post-tags-gated"
+      ],
+      "ranWith": [
+        "create-post-tags-gated"
+      ],
+      "passedTree": "7ec3ba616fdba6725e489505435d351e9abbc96a",
+      "visitedPaths": [
+        "/",
+        "/create-post",
+        "/post/1"
+      ]
+    },
+    "edit-post-category-change-clears-tag": {
+      "flowId": "edit-post-category-change-clears-tag",
+      "specDigest": "cec9b5d801ce03c7ae23734ffd574dd7cb91733336ecc68be33425802acf4184",
+      "status": "recorded",
+      "recordedAt": "2026-12-15T20:28:21.057Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "4ed27494c072bd97d92cee3bd460147a6bc94e2c8dc6df67e1d0a5cdf03682a4.json",
+        "267aa5df001cadc4387c438e1830462e3ced604962364544503e51937fb3a7d6.json",
+        "1bec06a8185771b2a65c3e87c029d9d9690c9a596092af444d16cd3d01e58413.json",
+        "d1f7b60c005cc9c075583f2682167ce57b62f7379bdbf95e0e4a0d1dc002c6b6.json",
+        "fa0f50494248ade2b48bd90a578ae22dfe7d5d1776bd02b46198878bad41ae57.json",
+        "4567a28780e1ad72e8b49b7dd9f75fe49eed1582c137d4f519789d573936d91d.json"
+      ],
+      "noChangeSteps": [
+        2
+      ],
+      "ranAfter": [
+        "create-post-tags-gated",
+        "create-post-tags-other-category",
+        "edit-post-tags-follow-category",
+        "feed-and-profile-shortened-name",
+        "home-page-loads"
+      ],
+      "ranWith": [
+        "create-post-tags-gated",
+        "create-post-tags-other-category",
+        "edit-post-tags-follow-category",
+        "feed-and-profile-shortened-name",
+        "home-page-loads",
+        "short-and-chosen-names-unchanged"
+      ],
+      "passedTree": "7ec3ba616fdba6725e489505435d351e9abbc96a",
+      "visitedPaths": [
+        "/",
+        "/create-post",
+        "/post/5"
+      ]
+    },
+    "edit-post-tags-follow-category": {
+      "flowId": "edit-post-tags-follow-category",
+      "specDigest": "a48cf33b434d7c0f07bf3395d68297d9a352d051b3a744532e6a6dc15de92284",
+      "status": "recorded",
+      "recordedAt": "2026-12-10T17:41:44.355Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "a2d639f583a48ef205e84a728140fc61804988a6b76f285a295d129888d68559.json",
+        "573a7484bcddd7551f4b57e3058ae16da19498229c90c328f885d6456c5edba0.json",
+        "4e726d389e217dd6c0d15959fa3c81f400d72b8ee8e58c5b82bd66f06224bb2d.json",
+        "ad3df7d24bb1046a785ad1d4c775fcb1441806698a89347dbaeeeaf2adcf7391.json",
+        "60bec3f01fe7eea38d4eed518e3ee447cd3922d71cab49404dd28d9688ab5d8d.json",
+        "4ffa063d25410ace9405556688f2d2eef0a8cdd83a43c7329fca9933608aeda5.json"
+      ],
+      "noChangeSteps": [
+        2
+      ],
+      "ranAfter": [
+        "create-post-tags-gated",
+        "create-post-tags-other-category"
+      ],
+      "ranWith": [
+        "create-post-tags-gated",
+        "create-post-tags-other-category"
+      ],
+      "passedTree": "7ec3ba616fdba6725e489505435d351e9abbc96a",
+      "visitedPaths": [
+        "/",
+        "/create-post",
+        "/post/2"
+      ]
+    },
+    "feed-and-profile-shortened-name": {
+      "flowId": "feed-and-profile-shortened-name",
+      "specDigest": "6d11cc4ad499b0dcac048eac3d5d1e0726fd1ab4df728f9804b7e03051461779",
+      "status": "recorded",
+      "recordedAt": "2026-12-12T15:09:02.451Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "2d991f78bec5ff434210c2e152ddb6ea3c2854e4f215068b1a79cab3d6c2dd81.json",
+        "ae4497ae2f7ecc9610fe61cbfb0062d21a63239b3be62bb9fc62b00ad5c5adda.json",
+        "269c135239d366da17bbdcf6122286d569bfb439064b31d6dc4d40cd197ec17b.json"
+      ],
+      "ranAfter": [
+        "create-post-tags-gated",
+        "create-post-tags-other-category",
+        "edit-post-tags-follow-category",
+        "home-page-loads"
+      ],
+      "ranWith": [
+        "create-post-tags-gated",
+        "create-post-tags-other-category",
+        "edit-post-tags-follow-category",
+        "home-page-loads"
+      ],
+      "passedTree": "7ec3ba616fdba6725e489505435d351e9abbc96a",
+      "visitedPaths": [
+        "/",
+        "/create-post",
+        "/post/3",
+        "/user/stitcher_b6rh3-imkpq-uvj37-v4d7t-sc3en-te6gf-wb2en-nkvno-45cs7-5sz6j-uae"
+      ]
+    },
+    "home-page-loads": {
+      "flowId": "home-page-loads",
+      "specDigest": "e7b597eaa6affc7760a384eb4564a5f4a08d899d9ecf591144f306469348012e",
+      "status": "recorded",
+      "recordedAt": "2026-12-10T19:43:12.757Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [],
+      "ranAfter": [
+        "create-post-tags-gated",
+        "create-post-tags-other-category",
+        "edit-post-tags-follow-category"
+      ],
+      "ranWith": [
+        "create-post-tags-gated",
+        "create-post-tags-other-category",
+        "edit-post-tags-follow-category"
+      ],
+      "passedTree": "7ec3ba616fdba6725e489505435d351e9abbc96a",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "post-image-3mb-accepted": {
+      "flowId": "post-image-3mb-accepted",
+      "specDigest": "d0bfb8cd0df9d60549a99ff212724cf51ab456989abad1814e8508254521868f",
+      "status": "record-failed",
+      "recordedAt": "2026-12-15T20:34:10.897Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "3f4a4b95925bfe894bc9bf29d92faaf500bc2c0ec0888611d9b0d771a7d5d239.json",
+        "7ac1e293f43f586ced061c74d7f82a60f1eca28c20c3a65092cffd813970a9af.json",
+        "10a908d98278a3e7c3dd765bf1f7a9333a68ae747849d49bbaa7d693201f4762.json"
+      ]
+    },
+    "post-image-over-3mb-rejected": {
+      "flowId": "post-image-over-3mb-rejected",
+      "specDigest": "0c905f9b68195d4821316dbd9d179b38d8ac4e479eb6a81825fa1b1a24bc087a",
+      "status": "recorded",
+      "recordedAt": "2026-12-15T20:34:10.897Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "0f153e86092e1e52d632f5d9c098b648d5fd81bfe602711a51c62be94869cf0c.json",
+        "d19306217c0d5a73a85fae9a40fa2c4c2eb5c079fbc2872d6b1d3cc869a1511c.json",
+        "35707cbf7e339d10b2cf13b15885e91cb82f8beb5db489bbdc4b2058048d80cd.json",
+        "18d9c0a8a0b5525823da8686e8c0685e1d7d31f64a4f3449a30301dd6567b2d5.json"
+      ],
+      "ranAfter": [
+        "beta-label-header"
+      ],
+      "ranWith": [
+        "beta-label-header",
+        "post-image-3mb-accepted"
+      ]
+    },
+    "short-and-chosen-names-unchanged": {
+      "flowId": "short-and-chosen-names-unchanged",
+      "specDigest": "0061905b45d6d34f1482c20f7544bf70ec1e4164fecfca4c9bafd08a6769e985",
+      "status": "recorded",
+      "recordedAt": "2026-12-12T17:33:16.501Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "b17797a03bc8d5a2a686bccb4072dfc3d03c4c0c21dddcf26e74b9b66ace167a.json",
+        "1a160a613e40e71000728e5138710b4381db2fbc2ec0034b4f944af04452188f.json",
+        "5c8f154a8d002f07e20d97157357020d09303b3cc0125c40c57a27b0815e3797.json",
+        "a2e6e4d7cc6387fb1292a780a3ed434dd77f59a5cf0e933f60f6e923ea479b30.json"
+      ],
+      "ranAfter": [
+        "create-post-tags-gated",
+        "create-post-tags-other-category",
+        "edit-post-tags-follow-category",
+        "feed-and-profile-shortened-name",
+        "home-page-loads"
+      ],
+      "ranWith": [
+        "create-post-tags-gated",
+        "create-post-tags-other-category",
+        "edit-post-tags-follow-category",
+        "feed-and-profile-shortened-name",
+        "home-page-loads"
+      ]
+    }
+  }
+}

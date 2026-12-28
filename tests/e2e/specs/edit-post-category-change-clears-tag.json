@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "edit-post-category-change-clears-tag",
+    "kind": "interactive",
+    "goal": "Change a post's category on the edit form, see the new category's tags, pick one and save successfully",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Create a post titled Tagged Afghan in the Afghans category with the Crochet tag and press Publish",
+      "Open the post titled Tagged Afghan",
+      "Press Edit",
+      "Set the category to Clothing",
+      "Select the Crochet tag",
+      "Press Save changes",
+      "Reload the page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Create Post"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Tagged Afghan"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Tagged Afghan"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Edit post"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Knitting"
+      },
+      {
+        "afterStep": 4,
+        "expectNoText": "Tag does not belong to this category"
+      },
+      {
+        "afterStep": 5,
+        "expectText": "Crochet"
+      },
+      {
+        "afterStep": 6,
+        "expectNoText": "Tag does not belong to this category"
+      },
+      {
+        "afterStep": 6,
+        "expectText": "Tagged Afghan"
+      },
+      {
+        "afterStep": 7,
+        "expectText": "Tagged Afghan"
+      },
+      {
+        "afterStep": 7,
+        "expectText": "Clothing"
+      },
+      {
+        "afterStep": 7,
+        "expectText": "Crochet"
+      }
+    ]
+  }
+}

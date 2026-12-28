@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "post-image-over-3mb-rejected",
+    "kind": "interactive",
+    "goal": "A post image larger than 3 MB is rejected with a clear message and not attached",
+    "requirementIndexes": [
+      0
+    ],
+    "acceptanceCriteriaIndexes": [
+      1
+    ],
+    "steps": [
+      "Sign in",
+      "Press Create Post",
+      "Add a post titled Oversized Photo Post with the body Testing the size limit",
+      "Upload fixtures/huge-photo.png to the Post images file input"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Create Post"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Create a post"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Oversized Photo Post"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "That image is too large. Please choose one under 3 MB."
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Images (0/4)"
+      }
+    ],
+    "fixtures": [
+      {
+        "kind": "png",
+        "name": "huge-photo.png",
+        "sizeKb": 3500
+      }
+    ]
+  }
+}

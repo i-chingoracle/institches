@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "home-page-loads",
+    "kind": "static",
+    "goal": "The home page opens and renders the feed without a stack overflow error",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the home page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Hot"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "New"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Top"
+      },
+      {
+        "afterStep": 0,
+        "expectNoText": "Maximum call stack size exceeded"
+      }
+    ]
+  }
+}

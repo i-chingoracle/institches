@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "fixtures": [
+    {
+      "name": "comment-photo.png",
+      "kind": "png",
+      "bytes": 2560026,
+      "sha256": "6a696b616c9f682a0c23be8e6ecd2a9e0325f10402087c10449ce0fcb3b79f3f",
+      "spec": {
+        "kind": "png",
+        "name": "comment-photo.png",
+        "sizeKb": 2500
+      }
+    },
+    {
+      "name": "huge-photo.png",
+      "kind": "png",
+      "bytes": 3584023,
+      "sha256": "d03ebd9c6559198091b8687af1329baa9d479200c548d09b38202f7dd77b4ad0",
+      "spec": {
+        "kind": "png",
+        "name": "huge-photo.png",
+        "sizeKb": 3500
+      }
+    },
+    {
+      "name": "post-photo.png",
+      "kind": "png",
+      "bytes": 2560023,
+      "sha256": "552a768c19f37d61ea384fa7f6f7060240281812827d858a2fd8e115762faad6",
+      "spec": {
+        "kind": "png",
+        "name": "post-photo.png",
+        "sizeKb": 2500
+      }
+    }
+  ]
+}

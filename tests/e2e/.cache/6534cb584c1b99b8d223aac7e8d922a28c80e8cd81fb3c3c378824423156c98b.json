@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-10T16:56:18.492Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"Granny Square Blanket\" into textbox \"Title\"",
+        "target": {
+          "role": "textbox",
+          "name": "Title",
+          "placeholder": "Give your post a clear title"
+        },
+        "value": "Granny Square Blanket"
+      },
+      {
+        "name": "type",
+        "summary": "type \"A cozy blanket\" into textbox \"Body\"",
+        "target": {
+          "role": "textbox",
+          "name": "Body",
+          "placeholder": "Tell the community about your project, pattern, or idea…"
+        },
+        "value": "A cozy blanket"
+      },
+      {
+        "name": "tap",
+        "summary": "tap combobox \"Category\"",
+        "target": {
+          "role": "combobox",
+          "name": "Category"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap option \"Afghans\"",
+        "target": {
+          "role": "option",
+          "name": "Afghans"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Publish\"",
+        "target": {
+          "role": "button",
+          "name": "Publish"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "edit-post-tags-follow-category.e2e.ts::edit-post-tags-follow-category",
+      "targetId": "web",
+      "instructionDigest": "e8510548d182afa7898852abdb8635f57a9eca4d9812daf7ed4643866c82fe62",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Filled Title \"Granny Square Blanket\", Body \"A cozy blanket\", selected Category Afghans, and pressed Publish. The app navigated to /post/0 showing the published post \"Granny Square Blanket\" in category Afghans with body \"A cozy blanket\".",
+    "startPath": "/create-post",
+    "endPath": "/post/0",
+    "endAnchors": [
+      {
+        "role": "button",
+        "name": "Upvote"
+      },
+      {
+        "role": "button",
+        "name": "Downvote"
+      },
+      {
+        "role": "link",
+        "name": "Afghans"
+      },
+      {
+        "role": "heading",
+        "name": "Granny Square Blanket"
+      },
+      {
+        "text": "just now"
+      },
+      {
+        "text": "0 comments"
+      },
+      {
+        "role": "button",
+        "name": "Pin"
+      },
+      {
+        "role": "button",
+        "name": "Edit"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Create a post"
+      },
+      {
+        "text": "Share a project, pattern, or link with the In Stitches community."
+      },
+      {
+        "text": "Status"
+      },
+      {
+        "role": "radio",
+        "name": "Publish",
+        "states": [
+          "checked"
+        ]
+      },
+      {
+        "role": "radio",
+        "name": "Draft"
+      },
+      {
+        "text": "Published posts are visible to everyone in the community."
+      },
+      {
+        "text": "Title"
+      },
+      {
+        "role": "textbox",
+        "name": "Title",
+        "placeholder": "Give your post a clear title"
+      }
+    ],
+    "endWaitMs": 11605,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

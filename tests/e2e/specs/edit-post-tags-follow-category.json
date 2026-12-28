@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "edit-post-tags-follow-category",
+    "kind": "interactive",
+    "goal": "Change the category on the Edit post form, see that category's tags, select one, save and find it after a reload",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Create a post titled Tagged Afghan in the Afghans category and press Publish",
+      "Open the post titled Tagged Afghan",
+      "Press Edit",
+      "Set the category to Clothing",
+      "Select the tag Crochet",
+      "Press Save",
+      "Reload the page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Create post"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Tagged Afghan"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Tagged Afghan"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Edit post"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Crochet"
+      },
+      {
+        "afterStep": 5,
+        "expectText": "Crochet"
+      },
+      {
+        "afterStep": 6,
+        "expectText": "Clothing"
+      },
+      {
+        "afterStep": 6,
+        "expectNoText": "Tag does not belong to this category"
+      },
+      {
+        "afterStep": 7,
+        "expectText": "Tagged Afghan"
+      },
+      {
+        "afterStep": 7,
+        "expectText": "Crochet"
+      }
+    ]
+  }
+}

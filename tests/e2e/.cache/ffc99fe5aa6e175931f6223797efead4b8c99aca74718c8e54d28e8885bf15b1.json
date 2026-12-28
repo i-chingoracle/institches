@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-10T16:37:21.881Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"Linen Summer Top\" into textbox \"Title\"",
+        "target": {
+          "role": "textbox",
+          "name": "Title",
+          "placeholder": "Give your post a clear title"
+        },
+        "value": "Linen Summer Top"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Publish\"",
+        "target": {
+          "role": "button",
+          "name": "Publish"
+        }
+      },
+      {
+        "name": "type",
+        "summary": "type \"A lightweight linen top I crocheted for…\" into textbox \"Body\"",
+        "target": {
+          "role": "textbox",
+          "name": "Body",
+          "placeholder": "Tell the community about your project, pattern, or idea…"
+        },
+        "value": "A lightweight linen top I crocheted for summer."
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Publish\"",
+        "target": {
+          "role": "button",
+          "name": "Publish"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "create-post-tags-other-category.e2e.ts::create-post-tags-other-category",
+      "targetId": "web",
+      "instructionDigest": "8a66a0fb394e65b4aad3c690fc40c899fd70cbc4e366d7670b58d6410bede616",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Filled Title \"Linen Summer Top\" (and a body, required by validation) on /create-post with Category Clothing and tag Knitting, then pressed Publish. The app navigated to /post/1 showing the published post \"Linen Summer Top\" with Clothing and Knitting tags.",
+    "startPath": "/create-post",
+    "endPath": "/post/1",
+    "endAnchors": [
+      {
+        "role": "button",
+        "name": "Upvote"
+      },
+      {
+        "role": "button",
+        "name": "Downvote"
+      },
+      {
+        "role": "link",
+        "name": "Clothing"
+      },
+      {
+        "role": "link",
+        "name": "Knitting"
+      },
+      {
+        "role": "heading",
+        "name": "Linen Summer Top"
+      },
+      {
+        "text": "just now"
+      },
+      {
+        "text": "0 comments"
+      },
+      {
+        "role": "button",
+        "name": "Pin"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Create a post"
+      },
+      {
+        "text": "Share a project, pattern, or link with the In Stitches community."
+      },
+      {
+        "text": "Status"
+      },
+      {
+        "role": "radio",
+        "name": "Publish",
+        "states": [
+          "checked"
+        ]
+      },
+      {
+        "role": "radio",
+        "name": "Draft"
+      },
+      {
+        "text": "Published posts are visible to everyone in the community."
+      },
+      {
+        "text": "Title"
+      },
+      {
+        "role": "textbox",
+        "name": "Title",
+        "placeholder": "Give your post a clear title"
+      }
+    ],
+    "endWaitMs": 11610,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-12T15:09:02.363Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Create Post\"",
+        "target": {
+          "role": "link",
+          "name": "Create Post"
+        }
+      },
+      {
+        "name": "type",
+        "summary": "type \"Lace Edging Notes\" into textbox \"Title\"",
+        "target": {
+          "role": "textbox",
+          "name": "Title",
+          "placeholder": "Give your post a clear title"
+        },
+        "value": "Lace Edging Notes"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Publish\"",
+        "target": {
+          "role": "button",
+          "name": "Publish"
+        }
+      },
+      {
+        "name": "type",
+        "summary": "type \"Notes on lace edging patterns.\" into textbox \"Body\"",
+        "target": {
+          "role": "textbox",
+          "name": "Body",
+          "placeholder": "Tell the community about your project, pattern, or idea…"
+        },
+        "value": "Notes on lace edging patterns."
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Publish\"",
+        "target": {
+          "role": "button",
+          "name": "Publish"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap combobox \"Category\"",
+        "target": {
+          "role": "combobox",
+          "name": "Category"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap option \"Afghans\"",
+        "target": {
+          "role": "option",
+          "name": "Afghans"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Publish\"",
+        "target": {
+          "role": "button",
+          "name": "Publish"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "short-and-chosen-names-unchanged.e2e.ts::short-and-chosen-names-unchanged",
+      "targetId": "web",
+      "instructionDigest": "6fb8d3823423da80df30a8cb726b6ee6aff036b9e91cd7c6cefac4f850b606f6",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Created a post titled \"Lace Edging Notes\" (body \"Notes on lace edging patterns.\", category Afghans) and pressed Publish. The app navigated to /post/1 showing heading \"Lace Edging Notes\" by u/Marguerite.",
+    "startPath": "/user/Marguerite?sort=newest&draftSort=newest&tab=posts",
+    "endPath": "/post/1",
+    "endAnchors": [
+      {
+        "role": "button",
+        "name": "Upvote"
+      },
+      {
+        "role": "button",
+        "name": "Downvote"
+      },
+      {
+        "role": "heading",
+        "name": "Lace Edging Notes"
+      },
+      {
+        "role": "link",
+        "name": "u/Marguerite"
+      },
+      {
+        "text": "just now"
+      },
+      {
+        "text": "Notes on lace edging patterns."
+      },
+      {
+        "role": "heading",
+        "name": "Comments"
+      },
+      {
+        "role": "textbox",
+        "name": "Share your thoughts…",
+        "placeholder": "Share your thoughts…"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Marguerite"
+      },
+      {
+        "text": "0 Klout"
+      },
+      {
+        "text": "Principal ID"
+      },
+      {
+        "role": "button",
+        "name": "Edit profile"
+      },
+      {
+        "role": "tab",
+        "name": "Posts",
+        "states": [
+          "selected"
+        ]
+      },
+      {
+        "role": "tab",
+        "name": "Comments"
+      },
+      {
+        "role": "button",
+        "name": "Newest first",
+        "states": [
+          "pressed"
+        ]
+      },
+      {
+        "role": "button",
+        "name": "Oldest first"
+      }
+    ],
+    "endWaitMs": 11649,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-15T20:28:09.558Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"Oversized Photo Post\" into textbox \"Title\"",
+        "target": {
+          "role": "textbox",
+          "name": "Title",
+          "placeholder": "Give your post a clear title"
+        },
+        "value": "Oversized Photo Post"
+      },
+      {
+        "name": "type",
+        "summary": "type \"Testing the size limit\" into textbox \"Body\"",
+        "target": {
+          "role": "textbox",
+          "name": "Body",
+          "placeholder": "Tell the community about your project, pattern, or idea…"
+        },
+        "value": "Testing the size limit"
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "post-image-over-3mb-rejected.e2e.ts::post-image-over-3mb-rejected",
+      "targetId": "web",
+      "instructionDigest": "81423395e27c0817aabe64b668b9781dcbd0880d44421536832332b297f379d7",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Filled the Create a post form: Title = \"Oversized Photo Post\", Body = \"Testing the size limit\". Form still shows Images (0/4) with Add image, Cancel and Publish; no image uploaded yet.",
+    "startPath": "/create-post",
+    "endPath": "/create-post",
+    "endAnchors": [
+      {
+        "role": "textbox",
+        "name": "Title",
+        "placeholder": "Give your post a clear title",
+        "value": "Oversized Photo Post"
+      },
+      {
+        "role": "textbox",
+        "name": "Body",
+        "text": "Testing the size limit",
+        "placeholder": "Tell the community about your project, pattern, or idea…",
+        "value": "Testing the size limit"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "textbox",
+        "name": "Title",
+        "placeholder": "Give your post a clear title"
+      },
+      {
+        "role": "textbox",
+        "name": "Body",
+        "placeholder": "Tell the community about your project, pattern, or idea…"
+      }
+    ],
+    "endWaitMs": 10663,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

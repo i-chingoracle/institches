@@ -1,0 +1,642 @@
+type _ImmutableObjectStorageRefillResult = 
+ record {
+   success: opt bool;
+   topped_up_amount: opt nat;
+ };
+type _ImmutableObjectStorageRefillInformation = record {
+                                                  proposed_top_up_amount:
+                                                   opt nat;};
+type _ImmutableObjectStorageCreateCertificateResult = 
+ record {
+   blob_hash: text;
+   method: text;
+ };
+type VoteRecord = 
+ record {
+   targetId: nat;
+   vote: int;
+   voter: principal;
+ };
+type VideoNode = 
+ record {
+   title: opt text;
+   videoId: text;
+ };
+type Value = 
+ variant {
+   "bool": bool;
+   float: float64;
+   "int": int;
+   "nat": nat;
+   "null";
+   "text": text;
+ };
+type UserStatus = 
+ variant {
+   active;
+   banned;
+   suspended;
+ };
+type UserRole = 
+ variant {
+   admin;
+   guest;
+   user;
+ };
+type UserRecord = 
+ record {
+   avatar: opt ExternalBlob;
+   description: text;
+   id: principal;
+   joinDate: Timestamp;
+   klout: int;
+   status: UserStatus;
+   username: text;
+ };
+type UserProfile = 
+ record {
+   avatar: opt ExternalBlob;
+   description: opt text;
+   username: text;
+ };
+type UserId = principal;
+type User = 
+ record {
+   avatar: opt ExternalBlob;
+   description: text;
+   id: principal;
+   joinDate: int;
+   klout: int;
+   status: UserStatus;
+   username: text;
+ };
+type UploadStatus = 
+ record {
+   complete: bool;
+   receivedBytes: nat;
+   receivedChunks: nat;
+ };
+type UpdatePostInput = 
+ record {
+   body: text;
+   category: text;
+   images: vec PostImage;
+   link: opt text;
+   status: PostStatus;
+   tagIds: vec nat;
+   title: text;
+ };
+type UnreadSummary = 
+ record {
+   perConversation: vec ConversationUnread;
+   total: nat;
+ };
+type Timestamp = int;
+type TagRecord = 
+ record {
+   createdAt: Timestamp;
+   id: nat;
+   name: text;
+ };
+type Tag = 
+ record {
+   createdAt: int;
+   id: nat;
+   name: text;
+ };
+type StartConversationResult = 
+ variant {
+   err: MessageError;
+   ok: ConversationId;
+ };
+type SortMode = 
+ variant {
+   hot;
+   new;
+   top;
+ };
+type SettingsRecord = 
+ record {
+   defaultSort: SortMode;
+   maxPostLength: nat;
+   siteName: text;
+ };
+type Settings = 
+ record {
+   defaultSort: SortMode;
+   maxPostLength: nat;
+   siteName: text;
+ };
+type SendMessageResult = 
+ variant {
+   err: MessageError;
+   ok: Message;
+ };
+type RibTicklerRecord = 
+ record {
+   createdAt: Timestamp;
+   id: nat;
+   image: ExternalBlob;
+ };
+type RibTickler = 
+ record {
+   createdAt: int;
+   id: nat;
+   image: ExternalBlob;
+ };
+type Result__1 = 
+ record {
+   hasMore: bool;
+   rows: vec vec Cell;
+ };
+type Result_4 = 
+ variant {
+   err: Error;
+   ok;
+ };
+type Result_3 = 
+ variant {
+   err: text;
+   ok;
+ };
+type Result_2 = 
+ variant {
+   err: MessageError;
+   ok: vec Message;
+ };
+type Result_1 = 
+ variant {
+   err: text;
+   ok: Tag;
+ };
+type Result = 
+ variant {
+   err: ProfileError;
+   ok;
+ };
+type RestoreSummary = 
+ record {
+   about: nat;
+   categories: nat;
+   commentVotes: nat;
+   comments: nat;
+   contributors: nat;
+   conversations: nat;
+   messages: nat;
+   postVotes: nat;
+   posts: nat;
+   ribticklers: nat;
+   settings: bool;
+   users: nat;
+ };
+type RestoreResult = 
+ variant {
+   err: RestoreError;
+   ok: RestoreSummary;
+ };
+type RestoreError = 
+ variant {
+   chunkOutOfOrder: record {
+                      expected: nat;
+                      received: nat;
+                    };
+   chunkTooLarge: record {
+                    max: nat;
+                    size: nat;
+                  };
+   commitFailed: text;
+   emptyBackup;
+   invalidJson: text;
+   noUploadInProgress;
+   notAdmin;
+   unsupportedVersion: record {
+                         found: nat;
+                         minSupported: nat;
+                         supported: nat;
+                       };
+   uploadIncomplete: record {
+                       expected: nat;
+                       received: nat;
+                     };
+ };
+type ProfileUpdate = 
+ record {
+   avatar: opt ExternalBlob;
+   description: opt text;
+   username: text;
+ };
+type ProfileError = 
+ variant {
+   anonymous;
+   descriptionTooLong;
+   emptyUsername;
+   usernameTaken;
+ };
+type PostStatus = 
+ variant {
+   draft;
+   published;
+ };
+type PostRecord = 
+ record {
+   author: principal;
+   body: text;
+   category: text;
+   commentCount: nat;
+   createdAt: Timestamp;
+   id: nat;
+   images: vec ExternalBlob;
+   link: opt text;
+   score: int;
+   status: PostStatus;
+   tagIds: vec nat;
+   title: text;
+   updatedAt: Timestamp;
+ };
+type PostImage = 
+ record {
+   "blob": ExternalBlob;
+   caption: opt text;
+   position: nat;
+ };
+type Post = 
+ record {
+   author: principal;
+   body: text;
+   category: text;
+   commentCount: nat;
+   createdAt: int;
+   id: nat;
+   images: vec PostImage;
+   link: opt text;
+   score: int;
+   status: PostStatus;
+   tagIds: vec nat;
+   title: text;
+   updatedAt: int;
+ };
+type PinnedPostRecord = 
+ record {
+   author: principal;
+   postId: nat;
+ };
+type MessageRecord = 
+ record {
+   body: text;
+   conversationId: nat;
+   createdAt: Timestamp;
+   id: nat;
+   recipient: principal;
+   sender: principal;
+ };
+type MessageError = 
+ variant {
+   anonymous;
+   bodyTooLong;
+   emptyBody;
+   notParticipant;
+   selfMessage;
+   unknownConversation;
+   unknownRecipient;
+ };
+type Message = 
+ record {
+   body: text;
+   conversationId: nat;
+   createdAt: Timestamp;
+   id: nat;
+   recipient: UserId;
+   sender: UserId;
+ };
+type MarkReadResult = 
+ variant {
+   err: MessageError;
+   ok: UnreadSummary;
+ };
+type InlineSpan = 
+ record {
+   bold: bool;
+   italic: bool;
+   link: opt text;
+   "text": text;
+ };
+type ImageNode = 
+ record {
+   alt: opt text;
+   "blob": ExternalBlob;
+   caption: opt text;
+ };
+type HeadingNode = 
+ record {
+   level: nat;
+   spans: vec InlineSpan;
+ };
+type ExternalBlob = blob;
+type Error = 
+ variant {
+   AmbiguousAttribute: record {
+                         field: text;
+                         sources: vec text;
+                       };
+   FrontendOriginMismatch: record {
+                             expected: vec text;
+                             got: text;
+                           };
+   FrontendOriginsNotConfigured;
+   MalformedCandid;
+   MissingField: text;
+   MixedSsoSources: record {
+                      otherKeys: vec text;
+                      ssoKeys: vec text;
+                    };
+   NoAttributes;
+   Stale: record {ageNs: nat;};
+   UnknownNonce;
+   UntrustedSsoSource: record {domain: text;};
+ };
+type DraftInput = 
+ record {
+   body: text;
+   category: text;
+   images: vec PostImage;
+   link: opt text;
+   tagIds: vec nat;
+   title: text;
+ };
+type CreatePostInput = 
+ record {
+   body: text;
+   category: text;
+   images: vec PostImage;
+   link: opt text;
+   status: PostStatus;
+   tagIds: vec nat;
+   title: text;
+ };
+type ConversationUnread = 
+ record {
+   conversationId: ConversationId;
+   unreadCount: nat;
+ };
+type ConversationSummary = 
+ record {
+   id: nat;
+   lastMessageAt: Timestamp;
+   lastMessageBody: opt text;
+   otherParticipant: UserId;
+   otherUsername: text;
+   unreadCount: nat;
+ };
+type ConversationRecord = 
+ record {
+   createdAt: Timestamp;
+   id: nat;
+   lastMessageAt: Timestamp;
+   participants: vec principal;
+ };
+type ConversationId = nat;
+type ContributorResult = 
+ variant {
+   err: ContributorError;
+   ok: vec Contributor;
+ };
+type ContributorRecord = 
+ record {
+   addedAt: Timestamp;
+   "principal": principal;
+ };
+type ContributorError = 
+ variant {
+   alreadyContributor: principal;
+   capReached: record {
+                 max: nat;
+                 reason: text;
+               };
+   invalidPrincipal: text;
+   notCanonicalAdmin;
+   notContributor: principal;
+ };
+type Contributor = 
+ record {
+   addedAt: int;
+   "principal": principal;
+ };
+type CommentRecord = 
+ record {
+   author: principal;
+   body: text;
+   createdAt: Timestamp;
+   id: nat;
+   image: opt ExternalBlob;
+   parentId: opt nat;
+   postId: nat;
+   score: int;
+ };
+type Comment = 
+ record {
+   author: principal;
+   body: text;
+   createdAt: int;
+   id: nat;
+   image: opt ExternalBlob;
+   parentId: opt nat;
+   postId: nat;
+   score: int;
+ };
+type Cell = 
+ record {
+   name: text;
+   value: Value;
+ };
+type CategoryRecord = 
+ record {
+   createdAt: Timestamp;
+   name: text;
+   parent: opt text;
+   tags: vec TagRecord;
+ };
+type Category = 
+ record {
+   createdAt: int;
+   name: text;
+   parent: opt text;
+ };
+type BackupDocument = 
+ record {
+   about: vec AboutRecord;
+   categories: vec CategoryRecord;
+   commentVotes: vec VoteRecord;
+   comments: vec CommentRecord;
+   contributors: vec ContributorRecord;
+   conversations: vec ConversationRecord;
+   exportedAt: Timestamp;
+   messages: vec MessageRecord;
+   pinnedPosts: vec PinnedPostRecord;
+   postVotes: vec VoteRecord;
+   posts: vec PostRecord;
+   ribticklers: vec RibTicklerRecord;
+   settings: opt SettingsRecord;
+   users: vec UserRecord;
+   version: nat;
+ };
+type AboutSaveResult = 
+ variant {
+   err: AboutSaveError;
+   ok: record {count: nat;};
+ };
+type AboutSaveError = 
+ variant {
+   captionTooLong: record {
+                     index: nat;
+                     length: nat;
+                     max: nat;
+                   };
+   emptyImageBlob: record {index: nat;};
+   invalidHeadingLevel: record {
+                          index: nat;
+                          level: nat;
+                        };
+   invalidLink: record {
+                  index: nat;
+                  url: text;
+                };
+   invalidVideoId: record {
+                     index: nat;
+                     videoId: text;
+                   };
+   spanTooLong: record {
+                  index: nat;
+                  length: nat;
+                  max: nat;
+                };
+   tooManyNodes: record {
+                   count: nat;
+                   max: nat;
+                 };
+ };
+type AboutRecord = 
+ record {
+   alt: opt text;
+   "blob": text;
+   caption: opt text;
+   elements: text;
+   kind: text;
+   nodes: text;
+   position: nat;
+   title: opt text;
+   videoId: text;
+ };
+type AboutNode = 
+ variant {
+   bullets: vec vec InlineSpan;
+   heading: HeadingNode;
+   image: ImageNode;
+   paragraph: vec InlineSpan;
+   video: VideoNode;
+ };
+type AboutDocument = vec AboutNode;
+service : {
+  _immutableObjectStorageBlobsAreLive: (hashes: vec blob) -> (vec bool) query;
+  _immutableObjectStorageBlobsToDelete: () -> (vec blob) query;
+  _immutableObjectStorageConfirmBlobDeletion: (blobs: vec blob) -> ();
+  _immutableObjectStorageCreateCertificate: (blobHash: text) ->
+   (_ImmutableObjectStorageCreateCertificateResult);
+  _immutableObjectStorageRefillCashier: (refillInformation:
+   opt _ImmutableObjectStorageRefillInformation) ->
+   (_ImmutableObjectStorageRefillResult);
+  _immutableObjectStorageUpdateGatewayPrincipals: () -> ();
+  _initialize_access_control: () -> ();
+  _internet_identity_sign_in_finish: () -> (Result_4);
+  _internet_identity_sign_in_start: () -> (blob);
+  addComment: (postId: nat, parentId: opt nat, body: text, image:
+   opt ExternalBlob) -> (nat);
+  addContributor: (principalText: text) -> (ContributorResult);
+  addRibTickler: (image: ExternalBlob) -> (nat);
+  assignCallerUserRole: (user: principal, role: UserRole) -> ();
+  banUser: ("principal": principal) -> ();
+  beginRestore: (totalBytes: nat) -> ();
+  claimAdmin: () -> ();
+  commitRestore: () -> (RestoreResult);
+  createCategory: (name: text, parent: opt text) -> ();
+  createPost: (input: CreatePostInput) -> (nat);
+  createTag: (category: text, name: text) -> (Result_1);
+  deleteCategory: (name: text, parent: opt text) -> ();
+  deleteComment: (id: nat) -> ();
+  deleteOwnComment: (commentId: nat) -> ();
+  deleteOwnDraft: (id: nat) -> ();
+  deleteOwnPost: (id: nat) -> ();
+  deletePost: (id: nat) -> ();
+  deleteRibTickler: (id: nat) -> ();
+  deleteTag: (category: text, tagId: nat) -> (Result_3);
+  execute: (qJson: text) -> (Result__1) query;
+  exportBackup: () -> (BackupDocument) query;
+  getAboutDocument: () -> (AboutDocument) query;
+  getApiDoc: () -> (text) query;
+  getCallerUserProfile: () -> (opt User) query;
+  getCallerUserRole: () -> (UserRole) query;
+  getCategory: (name: text, parent: opt text) -> (opt Category) query;
+  getComments: (postId: nat) -> (vec Comment) query;
+  getCommentsByAuthor: (author: principal) -> (vec Comment) query;
+  getConversationMessages: (conversationId: nat) -> (Result_2) query;
+  getFeed: (sort: SortMode) -> (vec Post) query;
+  getMyDrafts: () -> (vec Post) query;
+  getMyPinnedPost: () -> (opt nat) query;
+  getMyUnreadSummary: () -> (UnreadSummary) query;
+  getOrCreateConversationWith: (other: principal) ->
+   (StartConversationResult);
+  getPinnedPost: (author: principal) -> (opt nat) query;
+  getPost: (id: nat) -> (opt Post) query;
+  getPostsByAuthor: (author: principal) -> (vec Post) query;
+  getPostsByCategory: (category: text) -> (vec Post) query;
+  getRestoreStatus: () -> (UploadStatus) query;
+  getRibTicklers: () -> (vec RibTickler) query;
+  getSettings: () -> (Settings) query;
+  getUserByUsername: (username: text) -> (opt User) query;
+  getUserProfile: (user: principal) -> (opt User) query;
+  isAdminClaimUsed: () -> (bool) query;
+  isCallerAdmin: () -> (bool) query;
+  listAllComments: () -> (vec Comment) query;
+  listAllPosts: () -> (vec Post) query;
+  listAllTags: () -> (vec record {
+                            text;
+                            vec Tag;
+                          }) query;
+  listCategories: () -> (vec Category) query;
+  listContributors: () -> (vec Contributor) query;
+  listMyConversations: () -> (vec ConversationSummary) query;
+  listRibTicklers: () -> (vec RibTickler) query;
+  listTags: (category: text) -> (vec Tag) query;
+  listUsers: () -> (vec User) query;
+  markConversationRead: (conversationId: nat) -> (MarkReadResult);
+  pinPost: (id: nat) -> ();
+  publishDraft: (id: nat) -> (Post);
+  reactivateUser: ("principal": principal) -> ();
+  registerCaller: () -> ();
+  removeContributor: (principalText: text) -> (ContributorResult);
+  renameCategory: (oldName: text, newName: text, parent: opt text) -> ();
+  renameTag: (category: text, tagId: nat, name: text) -> (Result_1);
+  resetAdminAssignment: () -> ();
+  saveAboutDocument: (nodes: AboutDocument) -> (AboutSaveResult);
+  /// Saves the caller's profile (username + avatar) with validation.
+  /// Anonymous callers receive #anonymous; empty or duplicate usernames are rejected.
+  /// Saving a profile also registers the caller in access control (granting the
+  /// #user role, or #admin for the hardcoded admin principal) so a profile-only
+  /// user can post, comment, and vote without a separate registration call.
+  saveCallerProfile: (update: ProfileUpdate) -> (Result);
+  saveCallerUserProfile: (profile: UserProfile) -> ();
+  saveDraft: (input: DraftInput) -> (nat);
+  schema: () -> (text) query;
+  searchMembers: (term: text) -> (vec User) query;
+  searchPosts: (searchTerm: text) -> (vec Post) query;
+  sendMessage: (conversationId: nat, body: text) -> (SendMessageResult);
+  startConversation: (other: principal) -> (StartConversationResult);
+  suspendUser: ("principal": principal) -> ();
+  unpinPost: () -> ();
+  updateComment: (commentId: nat, body: text) -> (Comment);
+  updateDraft: (id: nat, input: DraftInput) -> (Post);
+  updatePost: (id: nat, input: UpdatePostInput) -> (Post);
+  updateSettings: (newSettings: Settings) -> ();
+  uploadChunk: (index: nat, data: blob) -> (UploadStatus);
+  voteComment: (commentId: nat, value: int) -> ();
+  votePost: (postId: nat, value: int) -> ();
+}

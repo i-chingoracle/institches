@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-12T15:09:02.361Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Your profile\"",
+        "target": {
+          "role": "link",
+          "name": "Your profile"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Edit profile\"",
+        "target": {
+          "role": "button",
+          "name": "Edit profile"
+        }
+      },
+      {
+        "name": "type",
+        "summary": "type \"Marguerite\" into textbox \"Display name\"",
+        "target": {
+          "role": "textbox",
+          "name": "Display name"
+        },
+        "value": "Marguerite"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Save\"",
+        "target": {
+          "role": "button",
+          "name": "Save"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "short-and-chosen-names-unchanged.e2e.ts::short-and-chosen-names-unchanged",
+      "targetId": "web",
+      "instructionDigest": "ad531848358f6c84e887cf15890e7ec310ba4a3ec0f924947177379cfc7ad99e",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Opened Edit profile, set Display name to \"Marguerite\", and pressed Save. The profile now shows heading \"Marguerite\" at /user/Marguerite with avatar \"M\" and the nav profile link updated.",
+    "startPath": "/?q=",
+    "endPath": "/user/Marguerite?sort=newest&draftSort=newest&tab=posts",
+    "endAnchors": [
+      {
+        "text": "M"
+      },
+      {
+        "role": "heading",
+        "name": "Marguerite"
+      },
+      {
+        "text": "0 Klout"
+      },
+      {
+        "text": "Principal ID"
+      },
+      {
+        "role": "button",
+        "name": "Edit profile"
+      },
+      {
+        "role": "tab",
+        "name": "Posts",
+        "states": [
+          "selected"
+        ]
+      },
+      {
+        "role": "tab",
+        "name": "Comments"
+      },
+      {
+        "role": "button",
+        "name": "Newest first",
+        "states": [
+          "pressed"
+        ]
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "S"
+      },
+      {
+        "role": "tab",
+        "name": "Hot"
+      },
+      {
+        "role": "tab",
+        "name": "New",
+        "states": [
+          "selected"
+        ]
+      },
+      {
+        "role": "tab",
+        "name": "Top"
+      },
+      {
+        "role": "button",
+        "name": "Upvote"
+      },
+      {
+        "role": "button",
+        "name": "Downvote"
+      },
+      {
+        "text": "just now"
+      },
+      {
+        "role": "tablist",
+        "name": "Sort feed"
+      }
+    ],
+    "endWaitMs": 11358,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}
